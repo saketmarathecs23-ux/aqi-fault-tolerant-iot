@@ -1,0 +1,401 @@
+Scenario,Fault rate,Model,Pipeline,Seed,RMSE
+A: spikes on AQI,10%,Clean-trained,Edge ON,1,10.706069851762734
+A: spikes on AQI,10%,Clean-trained,Edge ON,2,13.072538497956266
+A: spikes on AQI,10%,Clean-trained,Edge ON,3,10.552565093373047
+A: spikes on AQI,10%,Clean-trained,Edge ON,4,10.572125606419233
+A: spikes on AQI,10%,Clean-trained,Edge ON,5,11.020714592288844
+A: spikes on AQI,10%,Clean-trained,Edge ON,6,11.008156341884936
+A: spikes on AQI,10%,Clean-trained,Edge ON,7,10.919040294829017
+A: spikes on AQI,10%,Clean-trained,Edge ON,8,10.899337747847154
+A: spikes on AQI,10%,Clean-trained,Edge ON,9,10.316106218250876
+A: spikes on AQI,10%,Clean-trained,Edge ON,10,11.002869938465738
+A: spikes on AQI,10%,Clean-trained,Edge ON,11,10.677538094668277
+A: spikes on AQI,10%,Clean-trained,Edge ON,12,10.950622290701837
+A: spikes on AQI,10%,Clean-trained,Edge ON,13,11.60282193833329
+A: spikes on AQI,10%,Clean-trained,Edge ON,14,12.768446530724873
+A: spikes on AQI,10%,Clean-trained,Edge ON,15,10.2903876351087
+A: spikes on AQI,10%,Clean-trained,Edge ON,16,11.270118541751774
+A: spikes on AQI,10%,Clean-trained,Edge ON,17,10.678294316683527
+A: spikes on AQI,10%,Clean-trained,Edge ON,18,10.21730310457086
+A: spikes on AQI,10%,Clean-trained,Edge ON,19,10.593471699277416
+A: spikes on AQI,10%,Clean-trained,Edge ON,20,10.545358190412013
+A: spikes on AQI,20%,Clean-trained,Edge ON,1,11.41393340114553
+A: spikes on AQI,20%,Clean-trained,Edge ON,2,11.733460654902697
+A: spikes on AQI,20%,Clean-trained,Edge ON,3,11.338158581751168
+A: spikes on AQI,20%,Clean-trained,Edge ON,4,13.881514475720971
+A: spikes on AQI,20%,Clean-trained,Edge ON,5,10.593662279225455
+A: spikes on AQI,20%,Clean-trained,Edge ON,6,12.756972082774903
+A: spikes on AQI,20%,Clean-trained,Edge ON,7,12.470936971720226
+A: spikes on AQI,20%,Clean-trained,Edge ON,8,10.942105148794806
+A: spikes on AQI,20%,Clean-trained,Edge ON,9,11.594964757629636
+A: spikes on AQI,20%,Clean-trained,Edge ON,10,12.013396520036743
+A: spikes on AQI,20%,Clean-trained,Edge ON,11,11.924985327552573
+A: spikes on AQI,20%,Clean-trained,Edge ON,12,11.851128772380761
+A: spikes on AQI,20%,Clean-trained,Edge ON,13,13.55301593824946
+A: spikes on AQI,20%,Clean-trained,Edge ON,14,12.911943853553064
+A: spikes on AQI,20%,Clean-trained,Edge ON,15,10.882097256996152
+A: spikes on AQI,20%,Clean-trained,Edge ON,16,12.026914009774233
+A: spikes on AQI,20%,Clean-trained,Edge ON,17,11.220865808340195
+A: spikes on AQI,20%,Clean-trained,Edge ON,18,10.891151256216467
+A: spikes on AQI,20%,Clean-trained,Edge ON,19,11.438879557180885
+A: spikes on AQI,20%,Clean-trained,Edge ON,20,12.323999815254139
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,1,11.450733029275057
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,2,10.440250672385428
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,3,10.340314456285304
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,4,11.096934143336442
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,5,10.667567857296476
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,6,10.65797981458867
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,7,11.32582056778518
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,8,11.209128357778187
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,9,11.458655659639334
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,10,10.856779846754643
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,11,10.648411707047817
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,12,10.357926955258653
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,13,10.558078099474992
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,14,10.596315859204553
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,15,10.905690963278468
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,16,10.211892750788953
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,17,10.30963667118151
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,18,10.895455546171693
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,19,10.780679466092266
+B: spikes on AQI or PM2.5,10%,Clean-trained,Edge ON,20,10.589835025171503
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,1,12.598366593944291
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,2,11.24915958346065
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,3,12.482541810959182
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,4,11.689360771098979
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,5,13.885121874737333
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,6,11.236335489136966
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,7,10.671576430697082
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,8,10.81894469042447
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,9,12.314928479952053
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,10,11.340399278597072
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,11,11.424263802491943
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,12,11.188970711644343
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,13,12.20131365060741
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,14,12.318562734462683
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,15,10.211010495985555
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,16,11.124792399082928
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,17,10.631521316877558
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,18,11.164450872268718
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,19,11.981753560790724
+B: spikes on AQI or PM2.5,20%,Clean-trained,Edge ON,20,13.168566347589733
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,1,10.845952805969915
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,2,13.061898494067647
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,3,10.630666530622001
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,4,10.86066453604882
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,5,11.099865945248789
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,6,10.736696041858586
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,7,10.890807120601972
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,8,11.109304841094652
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,9,10.701606956847783
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,10,10.821353635923545
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,11,10.684790609743592
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,12,11.07491763506354
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,13,11.577114875494628
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,14,12.88998820587633
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,15,10.249060445959799
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,16,11.605339943834911
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,17,10.634561823345782
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,18,10.373591659964296
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,19,10.78548339759052
+A: spikes on AQI,10%,Augmented (AQI spikes),Edge ON,20,10.670250729174146
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,1,11.097663407435736
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,2,13.082026678136735
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,3,31.536792579786002
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,4,10.982198509508212
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,5,11.192372012751383
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,6,10.699161537521762
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,7,11.017687004660658
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,8,11.522672584032012
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,9,10.891802349311103
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,10,11.187789211073895
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,11,10.727563915265652
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,12,11.352177417008242
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,13,11.656740795995997
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,14,13.030994985006012
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,15,10.474683289958588
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,16,11.806329539996018
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,17,11.140675414478832
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,18,10.735580809820656
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,19,11.198298699605491
+A: spikes on AQI,10%,Augmented (AQI spikes),Repair OFF,20,10.680890074359375
+A: spikes on AQI,10%,Clean-trained,Repair OFF,1,18.796072107844548
+A: spikes on AQI,10%,Clean-trained,Repair OFF,2,17.64012681367381
+A: spikes on AQI,10%,Clean-trained,Repair OFF,3,35.15911304588135
+A: spikes on AQI,10%,Clean-trained,Repair OFF,4,22.831574411049314
+A: spikes on AQI,10%,Clean-trained,Repair OFF,5,17.44193641443767
+A: spikes on AQI,10%,Clean-trained,Repair OFF,6,12.156217439807921
+A: spikes on AQI,10%,Clean-trained,Repair OFF,7,15.89190018205843
+A: spikes on AQI,10%,Clean-trained,Repair OFF,8,18.894310724213838
+A: spikes on AQI,10%,Clean-trained,Repair OFF,9,19.26807807568449
+A: spikes on AQI,10%,Clean-trained,Repair OFF,10,17.141913250866992
+A: spikes on AQI,10%,Clean-trained,Repair OFF,11,15.326384546894996
+A: spikes on AQI,10%,Clean-trained,Repair OFF,12,19.65624599005228
+A: spikes on AQI,10%,Clean-trained,Repair OFF,13,15.514518711046485
+A: spikes on AQI,10%,Clean-trained,Repair OFF,14,18.369897265937478
+A: spikes on AQI,10%,Clean-trained,Repair OFF,15,16.868275778607074
+A: spikes on AQI,10%,Clean-trained,Repair OFF,16,18.640056863855875
+A: spikes on AQI,10%,Clean-trained,Repair OFF,17,15.970533781056611
+A: spikes on AQI,10%,Clean-trained,Repair OFF,18,18.28848164924887
+A: spikes on AQI,10%,Clean-trained,Repair OFF,19,16.25957417551509
+A: spikes on AQI,10%,Clean-trained,Repair OFF,20,17.187819265681313
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,1,11.26624152079954
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,2,11.643536833797537
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,3,11.421711739701625
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,4,11.255362296431873
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,5,10.749962906622775
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,6,13.171650281368061
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,7,12.381300134374273
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,8,11.01274923150029
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,9,11.958436018976316
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,10,11.984484223142983
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,11,11.716831412188446
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,12,11.63857176292684
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,13,13.727518710609163
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,14,11.642034434456349
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,15,10.73898819518669
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,16,12.105241169760099
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,17,10.98794407067352
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,18,10.9253943359729
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,19,11.332777302872792
+A: spikes on AQI,20%,Augmented (AQI spikes),Edge ON,20,12.168113305744912
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,1,11.508174092688678
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,2,11.82753085905698
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,3,40.56119825951225
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,4,12.218930894088636
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,5,19.83007392554146
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,6,13.91558044028437
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,7,31.63150580254508
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,8,32.91296265470579
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,9,12.319725022334513
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,10,12.26271860990603
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,11,16.914480822619126
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,12,12.700729037334845
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,13,14.172159081010076
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,14,25.04504587696764
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,15,11.475423888856032
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,16,12.610141591101621
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,17,11.331102821311443
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,18,30.937631777818986
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,19,11.664323884533204
+A: spikes on AQI,20%,Augmented (AQI spikes),Repair OFF,20,13.678389674128557
+A: spikes on AQI,20%,Clean-trained,Repair OFF,1,22.37376022701058
+A: spikes on AQI,20%,Clean-trained,Repair OFF,2,19.102695044941953
+A: spikes on AQI,20%,Clean-trained,Repair OFF,3,45.55835056611265
+A: spikes on AQI,20%,Clean-trained,Repair OFF,4,27.626901495135954
+A: spikes on AQI,20%,Clean-trained,Repair OFF,5,27.366684822776715
+A: spikes on AQI,20%,Clean-trained,Repair OFF,6,23.275035882339463
+A: spikes on AQI,20%,Clean-trained,Repair OFF,7,37.210593165796325
+A: spikes on AQI,20%,Clean-trained,Repair OFF,8,40.456746781580954
+A: spikes on AQI,20%,Clean-trained,Repair OFF,9,24.966010909797536
+A: spikes on AQI,20%,Clean-trained,Repair OFF,10,20.428189402315073
+A: spikes on AQI,20%,Clean-trained,Repair OFF,11,22.63968269452391
+A: spikes on AQI,20%,Clean-trained,Repair OFF,12,27.359006632008303
+A: spikes on AQI,20%,Clean-trained,Repair OFF,13,22.596439993372073
+A: spikes on AQI,20%,Clean-trained,Repair OFF,14,31.00012519541709
+A: spikes on AQI,20%,Clean-trained,Repair OFF,15,24.13208472846152
+A: spikes on AQI,20%,Clean-trained,Repair OFF,16,22.052785170824198
+A: spikes on AQI,20%,Clean-trained,Repair OFF,17,22.00383508286941
+A: spikes on AQI,20%,Clean-trained,Repair OFF,18,40.688234912186736
+A: spikes on AQI,20%,Clean-trained,Repair OFF,19,21.615527484401756
+A: spikes on AQI,20%,Clean-trained,Repair OFF,20,30.59122486968169
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,1,11.669935532135108
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,2,10.58096684978784
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,3,10.438233358589903
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,4,11.140331451549098
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,5,10.89106280980796
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,6,10.848212558330667
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,7,11.417509669685268
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,8,11.066504279021716
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,9,11.499536771002166
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,10,11.093889965925381
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,11,10.938820258755813
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,12,10.531370744736522
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,13,10.642265792443236
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,14,10.498683651604082
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,15,10.498033790493064
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,16,10.504016845368277
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,17,10.451713989184775
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,18,11.144485784637622
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,19,10.99240477696071
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Edge ON,20,10.536088738130275
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,1,16.757264758740124
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,2,16.652162128492982
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,3,11.92415382799617
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,4,12.814267594756439
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,5,14.066090401725925
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,6,11.064244736809195
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,7,26.325843749577757
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,8,26.171490232646402
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,9,14.200379929763356
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,10,13.440311536178251
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,11,13.484092844918196
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,12,13.03618236384569
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,13,11.22797954612847
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,14,11.470675663928104
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,15,15.526687842105574
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,16,12.709677712028771
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,17,12.787837004332538
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,18,13.612966240879015
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,19,11.702950882218595
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes),Repair OFF,20,13.386889632301875
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,1,11.716895723122814
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,2,10.791108016299873
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,3,10.730282848670338
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,4,11.436936138207052
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,5,11.136325625689853
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,6,11.095862200840902
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,7,11.58830224042596
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,8,11.348142833107032
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,9,11.920924579512445
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,10,11.182859975512535
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,11,11.154279179532965
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,12,10.788907648223487
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,13,10.974426952927299
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,14,10.65125059977241
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,15,10.92936166406986
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,16,10.68590012452492
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,17,10.780856168490784
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,18,11.340691726715747
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,19,11.157580645478173
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Edge ON,20,10.918591311242725
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,1,12.191369105777936
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,2,10.924431526494061
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,3,10.848282360565824
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,4,11.322076835890378
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,5,11.275238047041684
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,6,11.295305068192766
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,7,11.979157052076088
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,8,11.177755299194839
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,9,12.093271317538568
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,10,11.371561202273739
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,11,11.511217005929739
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,12,10.98198135135442
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,13,11.058474058555305
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,14,11.482549070963394
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,15,14.056724005707123
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,16,10.786329365661826
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,17,10.828794005496011
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,18,11.772579300181093
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,19,11.206134475157423
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes),Repair OFF,20,11.05522800350478
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,1,17.25121046929346
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,2,16.37343197457195
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,3,15.864637181645122
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,4,19.576585574178715
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,5,18.0049684175842
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,6,13.692248200552608
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,7,20.95645406896497
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,8,23.32101451384807
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,9,18.13473869418124
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,10,15.370029367022761
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,11,17.10978633243694
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,12,15.175560865041481
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,13,16.08680498152805
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,14,19.026921020063668
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,15,20.75969113737621
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,16,13.415594953917662
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,17,13.211608336059482
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,18,18.58976930177636
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,19,11.932713101286144
+B: spikes on AQI or PM2.5,10%,Clean-trained,Repair OFF,20,19.059944657229682
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,1,12.951245597670212
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,2,11.506080464513552
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,3,12.66788162786722
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,4,11.634655789350125
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,5,13.94371659722188
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,6,11.237862624142647
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,7,10.885636415688502
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,8,10.966293412519851
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,9,12.713992431711446
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,10,11.265023368651276
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,11,11.451201210553787
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,12,11.019771929538848
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,13,12.258478736579105
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,14,12.440726009898562
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,15,10.302378753474843
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,16,11.326602819091274
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,17,10.815044387322256
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,18,11.115674622765908
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,19,12.086689299780417
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Edge ON,20,12.767936491241999
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,1,18.303152291081545
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,2,20.226573244416848
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,3,14.96083195440948
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,4,17.652070571150507
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,5,16.831208979103504
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,6,14.131660283970392
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,7,21.123818022386313
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,8,23.02688205522182
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,9,16.294869193473723
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,10,20.78068509319756
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,11,14.241409849055607
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,12,26.526100821888004
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,13,13.910178535707653
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,14,14.997337030868392
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,15,17.352512216878218
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,16,16.641282181097786
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,17,18.626965567675043
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,18,17.003421626469223
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,19,14.890362315949513
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes),Repair OFF,20,18.524369393017878
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,1,12.12596440620492
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,2,11.815476277992795
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,3,12.927848757768658
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,4,11.973143979157518
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,5,13.739977805196112
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,6,11.324142970990406
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,7,11.044131237359954
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,8,11.207006497651546
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,9,12.742849929047052
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,10,11.212226474087759
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,11,11.751285131609606
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,12,11.453177914955349
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,13,12.210618508662442
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,14,12.733637185034752
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,15,10.538250016202408
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,16,11.485577017565722
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,17,11.152462092434657
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,18,11.30739386904541
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,19,12.335103149173424
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Edge ON,20,13.317053705269325
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,1,12.373192028940528
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,2,15.66301788414962
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,3,13.416887017185477
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,4,12.821138488630345
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,5,14.111602710088658
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,6,11.535437624858776
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,7,14.915494945319127
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,8,18.942547211987183
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,9,12.836085196315981
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,10,12.009919876352589
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,11,12.054403177783982
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,12,11.884337158661737
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,13,12.313500391653946
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,14,13.199692557157961
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,15,10.883761374559537
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,16,11.664858237704205
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,17,11.835396188137283
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,18,12.68293412247782
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,19,12.700983310647905
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes),Repair OFF,20,13.981519051948542
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,1,22.06870863062543
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,2,22.690234086057565
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,3,21.374338078739175
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,4,24.059194885555648
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,5,18.089531933857078
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,6,19.94420357327085
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,7,21.351618088858483
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,8,24.79208098826594
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,9,21.503094141735257
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,10,24.17839438656379
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,11,20.081426832174053
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,12,24.734188301774346
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,13,19.098188860938617
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,14,21.830484786702378
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,15,22.304363133153142
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,16,17.179824248866606
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,17,22.745113421098903
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,18,26.23314202537871
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,19,20.061292483529712
+B: spikes on AQI or PM2.5,20%,Clean-trained,Repair OFF,20,25.162458156920067

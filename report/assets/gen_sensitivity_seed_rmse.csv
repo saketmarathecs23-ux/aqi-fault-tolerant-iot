@@ -1,0 +1,81 @@
+Setting,Fault rate,Method,Seed,RMSE
+Sensitivity,10%,"Edge (tol 50, adopted)",1,11.450733029275057
+Sensitivity,10%,"Edge (tol 50, adopted)",2,10.440250672385428
+Sensitivity,10%,"Edge (tol 50, adopted)",3,10.340314456285304
+Sensitivity,10%,"Edge (tol 50, adopted)",4,11.096934143336442
+Sensitivity,10%,"Edge (tol 50, adopted)",5,10.667567857296476
+Sensitivity,10%,"Edge (tol 50, adopted)",6,10.65797981458867
+Sensitivity,10%,"Edge (tol 50, adopted)",7,11.32582056778518
+Sensitivity,10%,"Edge (tol 50, adopted)",8,11.209128357778187
+Sensitivity,10%,"Edge (tol 50, adopted)",9,11.458655659639334
+Sensitivity,10%,"Edge (tol 50, adopted)",10,10.856779846754643
+Sensitivity,10%,"Edge (tol 50, adopted)",11,10.648411707047817
+Sensitivity,10%,"Edge (tol 50, adopted)",12,10.357926955258653
+Sensitivity,10%,"Edge (tol 50, adopted)",13,10.558078099474992
+Sensitivity,10%,"Edge (tol 50, adopted)",14,10.596315859204553
+Sensitivity,10%,"Edge (tol 50, adopted)",15,10.905690963278468
+Sensitivity,10%,"Edge (tol 50, adopted)",16,10.211892750788953
+Sensitivity,10%,"Edge (tol 50, adopted)",17,10.30963667118151
+Sensitivity,10%,"Edge (tol 50, adopted)",18,10.895455546171693
+Sensitivity,10%,"Edge (tol 50, adopted)",19,10.780679466092266
+Sensitivity,10%,"Edge (tol 50, adopted)",20,10.589835025171503
+Sensitivity,10%,"Edge (tol 30, window rule)",1,11.269771769457483
+Sensitivity,10%,"Edge (tol 30, window rule)",2,10.228984428763702
+Sensitivity,10%,"Edge (tol 30, window rule)",3,10.09957838741258
+Sensitivity,10%,"Edge (tol 30, window rule)",4,10.872963162366299
+Sensitivity,10%,"Edge (tol 30, window rule)",5,10.393907165838543
+Sensitivity,10%,"Edge (tol 30, window rule)",6,10.42458221113959
+Sensitivity,10%,"Edge (tol 30, window rule)",7,11.194403426703921
+Sensitivity,10%,"Edge (tol 30, window rule)",8,10.531317557706009
+Sensitivity,10%,"Edge (tol 30, window rule)",9,11.24591357204142
+Sensitivity,10%,"Edge (tol 30, window rule)",10,10.62774901799653
+Sensitivity,10%,"Edge (tol 30, window rule)",11,10.424618144869104
+Sensitivity,10%,"Edge (tol 30, window rule)",12,10.123238087517187
+Sensitivity,10%,"Edge (tol 30, window rule)",13,10.322421891360666
+Sensitivity,10%,"Edge (tol 30, window rule)",14,10.409832013827588
+Sensitivity,10%,"Edge (tol 30, window rule)",15,10.6777093018663
+Sensitivity,10%,"Edge (tol 30, window rule)",16,9.968055683143247
+Sensitivity,10%,"Edge (tol 30, window rule)",17,10.067830852760713
+Sensitivity,10%,"Edge (tol 30, window rule)",18,10.692046368615712
+Sensitivity,10%,"Edge (tol 30, window rule)",19,10.549996696646492
+Sensitivity,10%,"Edge (tol 30, window rule)",20,10.354901564427232
+Sensitivity,20%,"Edge (tol 50, adopted)",1,12.598366593944291
+Sensitivity,20%,"Edge (tol 50, adopted)",2,11.24915958346065
+Sensitivity,20%,"Edge (tol 50, adopted)",3,12.482541810959182
+Sensitivity,20%,"Edge (tol 50, adopted)",4,11.689360771098979
+Sensitivity,20%,"Edge (tol 50, adopted)",5,13.885121874737333
+Sensitivity,20%,"Edge (tol 50, adopted)",6,11.236335489136966
+Sensitivity,20%,"Edge (tol 50, adopted)",7,10.671576430697082
+Sensitivity,20%,"Edge (tol 50, adopted)",8,10.81894469042447
+Sensitivity,20%,"Edge (tol 50, adopted)",9,12.314928479952053
+Sensitivity,20%,"Edge (tol 50, adopted)",10,11.340399278597072
+Sensitivity,20%,"Edge (tol 50, adopted)",11,11.424263802491943
+Sensitivity,20%,"Edge (tol 50, adopted)",12,11.188970711644343
+Sensitivity,20%,"Edge (tol 50, adopted)",13,12.20131365060741
+Sensitivity,20%,"Edge (tol 50, adopted)",14,12.318562734462683
+Sensitivity,20%,"Edge (tol 50, adopted)",15,10.211010495985555
+Sensitivity,20%,"Edge (tol 50, adopted)",16,11.124792399082928
+Sensitivity,20%,"Edge (tol 50, adopted)",17,10.631521316877558
+Sensitivity,20%,"Edge (tol 50, adopted)",18,11.164450872268718
+Sensitivity,20%,"Edge (tol 50, adopted)",19,11.981753560790724
+Sensitivity,20%,"Edge (tol 50, adopted)",20,13.168566347589733
+Sensitivity,20%,"Edge (tol 30, window rule)",1,12.181363407428595
+Sensitivity,20%,"Edge (tol 30, window rule)",2,11.028280549695541
+Sensitivity,20%,"Edge (tol 30, window rule)",3,12.423699197325886
+Sensitivity,20%,"Edge (tol 30, window rule)",4,11.484395384352615
+Sensitivity,20%,"Edge (tol 30, window rule)",5,12.361224217371017
+Sensitivity,20%,"Edge (tol 30, window rule)",6,11.236335489136966
+Sensitivity,20%,"Edge (tol 30, window rule)",7,10.671576430697082
+Sensitivity,20%,"Edge (tol 30, window rule)",8,10.589095559257753
+Sensitivity,20%,"Edge (tol 30, window rule)",9,12.29701391586115
+Sensitivity,20%,"Edge (tol 30, window rule)",10,11.12133248970794
+Sensitivity,20%,"Edge (tol 30, window rule)",11,11.206836483930516
+Sensitivity,20%,"Edge (tol 30, window rule)",12,10.932214307419226
+Sensitivity,20%,"Edge (tol 30, window rule)",13,11.998971106140104
+Sensitivity,20%,"Edge (tol 30, window rule)",14,12.258933050073507
+Sensitivity,20%,"Edge (tol 30, window rule)",15,9.967151844822853
+Sensitivity,20%,"Edge (tol 30, window rule)",16,10.938440233900966
+Sensitivity,20%,"Edge (tol 30, window rule)",17,10.425284823608733
+Sensitivity,20%,"Edge (tol 30, window rule)",18,11.21535670953869
+Sensitivity,20%,"Edge (tol 30, window rule)",19,12.023620736324501
+Sensitivity,20%,"Edge (tol 30, window rule)",20,12.980389832339444

@@ -1,0 +1,4 @@
+Model,"RMSE no faults, Repair OFF","RMSE no faults, Edge ON"
+Clean-trained,10.097,10.097
+Augmented (AQI spikes),10.248,10.248
+Augmented (AQI+PM2.5 spikes),10.561,10.561

@@ -1,0 +1,121 @@
+Setting,Fault,Method,Seed,RMSE
+Fold 2019-01,No faults,Edge (recalibrated),1,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),2,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),3,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),4,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),5,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),6,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),7,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),8,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),9,12.325112608985599
+Fold 2019-01,No faults,Edge (recalibrated),10,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),1,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),2,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),3,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),4,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),5,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),6,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),7,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),8,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),9,12.325112608985599
+Fold 2019-01,No faults,Edge + both (recalibrated),10,12.325112608985599
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),1,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),2,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),3,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),4,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),5,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),6,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),7,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),8,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),9,12.393866598372025
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),10,12.393866598372025
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),1,17.105129945926542
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),2,14.883132673829564
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),3,16.18514082897786
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),4,15.920226884013353
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),5,16.87093596158139
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),6,14.899446118660155
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),7,17.020894750405915
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),8,17.7556528338145
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),9,20.065067958962967
+Fold 2019-01,"Stuck, 7 readings",Edge (recalibrated),10,15.915418896587239
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),1,17.08621323040729
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),2,14.886685312315569
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),3,16.168073482556995
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),4,15.903169149920684
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),5,16.87075532696144
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),6,14.881199160737635
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),7,17.012017738277624
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),8,17.747652715868565
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),9,20.077006509552547
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),10,15.922670797629094
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),1,16.469197447369424
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),2,14.877221839790174
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),3,14.859308146710635
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),4,15.010047605550058
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),5,16.261294663121973
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),6,14.279804228042092
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),7,16.023613228813076
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),8,14.6894498986237
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),9,16.357637989770883
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),10,15.01041851094187
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),1,19.85019282921813
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),2,18.713809380734364
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),3,20.338096904929078
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),4,21.233849981279242
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),5,20.035754239348226
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),6,20.660701814085346
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),7,21.319078152425607
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),8,20.846177269004723
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),9,21.162511983730536
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),10,18.64490536725371
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),1,14.303508930321266
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),2,15.47162357758143
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),3,14.53061270196496
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),4,15.79971530467531
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),5,14.492653742500027
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),6,15.290427233158905
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),7,14.63479895734745
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),8,14.560850128204875
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),9,14.336610861323223
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),10,14.953287856514374
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),1,13.754178071519828
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),2,14.929805124111834
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),3,13.824887039261899
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),4,15.022469708867652
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),5,14.030950188309173
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),6,14.719572858522854
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),7,14.216700155949544
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),8,13.56295806437681
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),9,13.439502102319183
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),10,13.5898378828196
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),1,20.333320897882466
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),2,18.91790567742054
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),3,28.212728004015695
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),4,12.618511448713699
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),5,20.494917552091614
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),6,15.668050780082785
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),7,20.486173017186736
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),8,21.34386511762433
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),9,17.558205786437238
+Fold 2019-01,"All seven kinds, 10%",Edge (recalibrated),10,21.122323531601026
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),1,20.331754520837706
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),2,18.535609269430854
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),3,27.381983431097154
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),4,12.618852267735962
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),5,19.473613099341815
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),6,14.066839391527616
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),7,18.965283019967632
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),8,20.774690014349375
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),9,15.16677553072233
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),10,21.1165809675298
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),1,20.306738217472716
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),2,18.285550054529487
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),3,27.114006424136804
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),4,12.56934949950312
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),5,19.70527054084546
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),6,14.162141487465412
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),7,19.144992064606505
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),8,20.389410005799956
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),9,15.018506735350128
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),10,21.08450799367073

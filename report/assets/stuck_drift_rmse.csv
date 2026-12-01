@@ -1,0 +1,14 @@
+Fault,Repair OFF,Edge,Edge + stuck fix,Edge + AQI check,Edge + both
+No faults,10.097,10.097,10.097,10.097,10.097
+"Stuck, 3 readings",11.981,11.977,11.226,11.977,11.226
+"Stuck, 7 readings",14.541,14.544,13.704,14.544,13.704
+"Stuck, 14 readings",16.337,16.364,15.934,16.434,15.987
+"Drift on AQI (+5% per reading, 14)",17.098,17.098,17.098,13.284,13.284
+"Drift on AQI, downward (-3% per reading, 14)",11.395,11.345,11.345,11.345,11.345
+"Drift on PM2.5 (+5% per reading, 14)",16.516,13.178,13.178,13.183,13.183
+Drift on AQI and PM2.5 together,22.318,21.571,21.571,20.205,20.205
+Spike x3-8 on AQI,38.166,10.762,10.762,10.177,10.177
+"Default five kinds, 10%",17.855,10.95,10.745,10.95,10.744
+"Default five kinds, 20%",22.005,11.829,11.883,11.767,11.819
+"All seven kinds, 10%",17.15,14.251,14.182,13.798,13.725
+"All seven kinds, 20%",21.01,16.327,16.317,15.586,15.575

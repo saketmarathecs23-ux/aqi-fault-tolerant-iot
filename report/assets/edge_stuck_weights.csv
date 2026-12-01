@@ -1,0 +1,6 @@
+,weight on last value,RMSE keep frozen value,RMSE recent mean,RMSE blend
+lead 1,0.589,22.466,22.79,20.05
+lead 2,0.343,27.253,23.565,22.76
+lead 3,0.242,30.117,23.926,23.887
+leads 4-7,0.19,30.373,24.352,24.216
+leads 8-14,0.144,31.814,25.044,25.029

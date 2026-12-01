@@ -1,0 +1,81 @@
+Setting,Fault rate,Method,Seed,RMSE
+Fold 2018-07,10%,Repair OFF (naive),1,22.842173398714124
+Fold 2018-07,10%,Repair OFF (naive),2,20.15042936444354
+Fold 2018-07,10%,Repair OFF (naive),3,19.147476467733746
+Fold 2018-07,10%,Repair OFF (naive),4,26.64595780686172
+Fold 2018-07,10%,Repair OFF (naive),5,24.291155995863694
+Fold 2018-07,10%,Repair OFF (naive),6,22.162847181540275
+Fold 2018-07,10%,Repair OFF (naive),7,25.5766683443896
+Fold 2018-07,10%,Repair OFF (naive),8,32.476745585821156
+Fold 2018-07,10%,Repair OFF (naive),9,26.993346239560427
+Fold 2018-07,10%,Repair OFF (naive),10,19.83528015962943
+Fold 2018-07,10%,Hampel (calibrated),1,23.606978430791777
+Fold 2018-07,10%,Hampel (calibrated),2,19.922441254072705
+Fold 2018-07,10%,Hampel (calibrated),3,15.601447748227065
+Fold 2018-07,10%,Hampel (calibrated),4,15.8876930911395
+Fold 2018-07,10%,Hampel (calibrated),5,16.31078069967735
+Fold 2018-07,10%,Hampel (calibrated),6,19.196841519197548
+Fold 2018-07,10%,Hampel (calibrated),7,18.007318433634964
+Fold 2018-07,10%,Hampel (calibrated),8,31.14787592417679
+Fold 2018-07,10%,Hampel (calibrated),9,21.265509953887797
+Fold 2018-07,10%,Hampel (calibrated),10,15.713057927185176
+Fold 2018-07,10%,Hampel (cal.) + cross-check,1,23.606978430791777
+Fold 2018-07,10%,Hampel (cal.) + cross-check,2,17.69018184343638
+Fold 2018-07,10%,Hampel (cal.) + cross-check,3,15.601447748227065
+Fold 2018-07,10%,Hampel (cal.) + cross-check,4,15.8876930911395
+Fold 2018-07,10%,Hampel (cal.) + cross-check,5,16.31078069967735
+Fold 2018-07,10%,Hampel (cal.) + cross-check,6,19.196841519197548
+Fold 2018-07,10%,Hampel (cal.) + cross-check,7,18.007318433634964
+Fold 2018-07,10%,Hampel (cal.) + cross-check,8,19.367806339131697
+Fold 2018-07,10%,Hampel (cal.) + cross-check,9,21.265509953887797
+Fold 2018-07,10%,Hampel (cal.) + cross-check,10,15.713057927185176
+Fold 2018-07,10%,Edge (recalibrated),1,17.956127355735273
+Fold 2018-07,10%,Edge (recalibrated),2,16.421766257181183
+Fold 2018-07,10%,Edge (recalibrated),3,14.86471387821907
+Fold 2018-07,10%,Edge (recalibrated),4,15.553104240343439
+Fold 2018-07,10%,Edge (recalibrated),5,15.9613124821816
+Fold 2018-07,10%,Edge (recalibrated),6,18.356588335041938
+Fold 2018-07,10%,Edge (recalibrated),7,16.34751389590855
+Fold 2018-07,10%,Edge (recalibrated),8,19.969232333079994
+Fold 2018-07,10%,Edge (recalibrated),9,18.977993766204843
+Fold 2018-07,10%,Edge (recalibrated),10,14.920258068283397
+Fold 2018-07,20%,Repair OFF (naive),1,28.107909877200676
+Fold 2018-07,20%,Repair OFF (naive),2,28.633118573098614
+Fold 2018-07,20%,Repair OFF (naive),3,29.737944110472437
+Fold 2018-07,20%,Repair OFF (naive),4,36.855526877269014
+Fold 2018-07,20%,Repair OFF (naive),5,23.582285217910947
+Fold 2018-07,20%,Repair OFF (naive),6,38.28357115075532
+Fold 2018-07,20%,Repair OFF (naive),7,33.22014919649463
+Fold 2018-07,20%,Repair OFF (naive),8,26.40962657747244
+Fold 2018-07,20%,Repair OFF (naive),9,32.898544614841626
+Fold 2018-07,20%,Repair OFF (naive),10,27.338985650552196
+Fold 2018-07,20%,Hampel (calibrated),1,21.977822259978552
+Fold 2018-07,20%,Hampel (calibrated),2,18.97635200919616
+Fold 2018-07,20%,Hampel (calibrated),3,24.065840899795823
+Fold 2018-07,20%,Hampel (calibrated),4,18.06466168858628
+Fold 2018-07,20%,Hampel (calibrated),5,20.457964957927274
+Fold 2018-07,20%,Hampel (calibrated),6,39.6436485531339
+Fold 2018-07,20%,Hampel (calibrated),7,24.06330797130723
+Fold 2018-07,20%,Hampel (calibrated),8,22.41306287330309
+Fold 2018-07,20%,Hampel (calibrated),9,24.29464773677211
+Fold 2018-07,20%,Hampel (calibrated),10,24.761100149869513
+Fold 2018-07,20%,Hampel (cal.) + cross-check,1,21.977822259978552
+Fold 2018-07,20%,Hampel (cal.) + cross-check,2,18.946223880055538
+Fold 2018-07,20%,Hampel (cal.) + cross-check,3,23.874700397982096
+Fold 2018-07,20%,Hampel (cal.) + cross-check,4,18.06466168858628
+Fold 2018-07,20%,Hampel (cal.) + cross-check,5,20.457964957927274
+Fold 2018-07,20%,Hampel (cal.) + cross-check,6,39.33217243157073
+Fold 2018-07,20%,Hampel (cal.) + cross-check,7,24.06330797130723
+Fold 2018-07,20%,Hampel (cal.) + cross-check,8,20.320078425667422
+Fold 2018-07,20%,Hampel (cal.) + cross-check,9,24.29464773677211
+Fold 2018-07,20%,Hampel (cal.) + cross-check,10,20.199926378252304
+Fold 2018-07,20%,Edge (recalibrated),1,17.963904926818675
+Fold 2018-07,20%,Edge (recalibrated),2,17.500139983741544
+Fold 2018-07,20%,Edge (recalibrated),3,22.180960248092784
+Fold 2018-07,20%,Edge (recalibrated),4,17.4089610348575
+Fold 2018-07,20%,Edge (recalibrated),5,21.71685962007955
+Fold 2018-07,20%,Edge (recalibrated),6,30.388484823862306
+Fold 2018-07,20%,Edge (recalibrated),7,19.680772031978965
+Fold 2018-07,20%,Edge (recalibrated),8,21.801387167278655
+Fold 2018-07,20%,Edge (recalibrated),9,21.563253041477047
+Fold 2018-07,20%,Edge (recalibrated),10,16.54857567075696

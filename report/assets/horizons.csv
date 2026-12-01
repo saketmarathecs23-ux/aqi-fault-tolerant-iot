@@ -1,0 +1,4 @@
+Horizon (days),Bengaluru test rows,RF MAE,RF RMSE,RF R2,Persistence MAE,Persistence RMSE,Persistence R2
+1,401,7.293,10.097,0.735,8.017,11.429,0.66
+3,399,13.126,17.394,0.21,12.363,17.543,0.196
+7,395,14.714,19.867,-0.032,14.035,20.105,-0.057

@@ -1,0 +1,201 @@
+Fault,Setup,Seed,RMSE
+"Stuck, 3 readings",Clean + OFF,1,13.797219008520424
+"Stuck, 3 readings",Clean + OFF,2,13.169092835488922
+"Stuck, 3 readings",Clean + OFF,3,11.479849528608868
+"Stuck, 3 readings",Clean + OFF,4,11.521214723965123
+"Stuck, 3 readings",Clean + OFF,5,11.906628283012175
+"Stuck, 3 readings",Clean + OFF,6,11.878084358596094
+"Stuck, 3 readings",Clean + OFF,7,11.167374796718073
+"Stuck, 3 readings",Clean + OFF,8,12.245320168229327
+"Stuck, 3 readings",Clean + OFF,9,11.489963860418175
+"Stuck, 3 readings",Clean + OFF,10,11.15552800967142
+"Stuck, 3 readings",Clean + Edge,1,13.797219008520424
+"Stuck, 3 readings",Clean + Edge,2,13.169092835488922
+"Stuck, 3 readings",Clean + Edge,3,11.479849528608868
+"Stuck, 3 readings",Clean + Edge,4,11.521214723965123
+"Stuck, 3 readings",Clean + Edge,5,11.906628283012175
+"Stuck, 3 readings",Clean + Edge,6,11.878084358596094
+"Stuck, 3 readings",Clean + Edge,7,11.125884066416997
+"Stuck, 3 readings",Clean + Edge,8,12.245320168229327
+"Stuck, 3 readings",Clean + Edge,9,11.489963860418175
+"Stuck, 3 readings",Clean + Edge,10,11.15552800967142
+"Stuck, 3 readings",Clean + Hampel + cross-check,1,18.98701774615403
+"Stuck, 3 readings",Clean + Hampel + cross-check,2,14.554007452166077
+"Stuck, 3 readings",Clean + Hampel + cross-check,3,12.976591453387508
+"Stuck, 3 readings",Clean + Hampel + cross-check,4,13.321428994251248
+"Stuck, 3 readings",Clean + Hampel + cross-check,5,14.123775187997621
+"Stuck, 3 readings",Clean + Hampel + cross-check,6,13.893110509831986
+"Stuck, 3 readings",Clean + Hampel + cross-check,7,14.770498508328643
+"Stuck, 3 readings",Clean + Hampel + cross-check,8,16.39836025384741
+"Stuck, 3 readings",Clean + Hampel + cross-check,9,13.327504314737686
+"Stuck, 3 readings",Clean + Hampel + cross-check,10,13.402011336189863
+"Stuck, 3 readings",Augmented + OFF,1,14.180995220237856
+"Stuck, 3 readings",Augmented + OFF,2,13.674864255504835
+"Stuck, 3 readings",Augmented + OFF,3,12.025507283953097
+"Stuck, 3 readings",Augmented + OFF,4,11.7313388795879
+"Stuck, 3 readings",Augmented + OFF,5,12.15724367673287
+"Stuck, 3 readings",Augmented + OFF,6,12.31357637041023
+"Stuck, 3 readings",Augmented + OFF,7,11.404022199171747
+"Stuck, 3 readings",Augmented + OFF,8,12.848420650685343
+"Stuck, 3 readings",Augmented + OFF,9,11.824267814609957
+"Stuck, 3 readings",Augmented + OFF,10,11.55924985054099
+"Stuck, 3 readings",Augmented + Edge,1,14.180995220237856
+"Stuck, 3 readings",Augmented + Edge,2,13.674864255504835
+"Stuck, 3 readings",Augmented + Edge,3,12.025507283953097
+"Stuck, 3 readings",Augmented + Edge,4,11.7313388795879
+"Stuck, 3 readings",Augmented + Edge,5,12.15724367673287
+"Stuck, 3 readings",Augmented + Edge,6,12.31357637041023
+"Stuck, 3 readings",Augmented + Edge,7,11.323496280630659
+"Stuck, 3 readings",Augmented + Edge,8,12.848420650685343
+"Stuck, 3 readings",Augmented + Edge,9,11.824267814609957
+"Stuck, 3 readings",Augmented + Edge,10,11.55924985054099
+Duplicate,Clean + OFF,1,10.094836764492314
+Duplicate,Clean + OFF,2,10.105785533390405
+Duplicate,Clean + OFF,3,10.096690172102017
+Duplicate,Clean + OFF,4,10.081200606739095
+Duplicate,Clean + OFF,5,10.103023414168252
+Duplicate,Clean + OFF,6,10.07875249882982
+Duplicate,Clean + OFF,7,10.095168466725609
+Duplicate,Clean + OFF,8,10.218452906409011
+Duplicate,Clean + OFF,9,10.062949344066425
+Duplicate,Clean + OFF,10,10.116937348906324
+Duplicate,Clean + Edge,1,10.097433141515793
+Duplicate,Clean + Edge,2,10.097433141515793
+Duplicate,Clean + Edge,3,10.097433141515793
+Duplicate,Clean + Edge,4,10.097433141515793
+Duplicate,Clean + Edge,5,10.097433141515793
+Duplicate,Clean + Edge,6,10.097433141515793
+Duplicate,Clean + Edge,7,10.097433141515793
+Duplicate,Clean + Edge,8,10.097433141515793
+Duplicate,Clean + Edge,9,10.097433141515793
+Duplicate,Clean + Edge,10,10.097433141515793
+Duplicate,Clean + Hampel + cross-check,1,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,2,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,3,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,4,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,5,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,6,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,7,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,8,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,9,10.10220625701889
+Duplicate,Clean + Hampel + cross-check,10,10.10220625701889
+Duplicate,Augmented + OFF,1,10.533125579632534
+Duplicate,Augmented + OFF,2,10.585762229054401
+Duplicate,Augmented + OFF,3,10.641023393703101
+Duplicate,Augmented + OFF,4,10.62160051234701
+Duplicate,Augmented + OFF,5,10.574456796151084
+Duplicate,Augmented + OFF,6,10.54361277972962
+Duplicate,Augmented + OFF,7,10.614721826377343
+Duplicate,Augmented + OFF,8,10.621704367864144
+Duplicate,Augmented + OFF,9,10.599531408736333
+Duplicate,Augmented + OFF,10,10.643153560187677
+Duplicate,Augmented + Edge,1,10.561261283589635
+Duplicate,Augmented + Edge,2,10.561261283589635
+Duplicate,Augmented + Edge,3,10.561261283589635
+Duplicate,Augmented + Edge,4,10.561261283589635
+Duplicate,Augmented + Edge,5,10.561261283589635
+Duplicate,Augmented + Edge,6,10.561261283589635
+Duplicate,Augmented + Edge,7,10.561261283589635
+Duplicate,Augmented + Edge,8,10.561261283589635
+Duplicate,Augmented + Edge,9,10.561261283589635
+Duplicate,Augmented + Edge,10,10.561261283589635
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,1,11.162030580646684
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,2,11.117772574574014
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,3,10.539472560705082
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,4,10.887666149801166
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,5,10.98824881271237
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,6,10.755094246188131
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,7,10.841053636645215
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,8,10.590958667008586
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,9,10.881738612208938
+"Noise on AQI (sd 20%, 7 readings)",Clean + OFF,10,11.03349929965608
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,1,11.162030580646684
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,2,10.855192093488427
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,3,10.910456688407956
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,4,10.960874967349792
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,5,10.98824881271237
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,6,10.755094246188131
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,7,10.820880370608137
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,8,10.430929720089019
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,9,10.918906513537497
+"Noise on AQI (sd 20%, 7 readings)",Clean + Edge,10,10.896659606780187
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,1,11.169998487442884
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,2,10.804844854008872
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,3,10.920145945399627
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,4,11.037401420271868
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,5,10.947406956777789
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,6,10.723601380068335
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,7,10.8371393435777
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,8,10.462158750024928
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,9,10.928436707294264
+"Noise on AQI (sd 20%, 7 readings)",Clean + Hampel + cross-check,10,10.918954969155878
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,1,11.334316875199468
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,2,11.09091810453473
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,3,11.366611965799105
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,4,11.68394231327979
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,5,11.350162736262897
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,6,11.338283701986521
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,7,11.130159760612518
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,8,11.011241617438335
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,9,11.316849172231308
+"Noise on AQI (sd 20%, 7 readings)",Augmented + OFF,10,11.555205294109985
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,1,11.334316875199468
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,2,11.12444340561756
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,3,11.500984903070187
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,4,11.79673304240693
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,5,11.350162736262897
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,6,11.338283701986521
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,7,11.244362918542352
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,8,10.892684591892571
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,9,11.37188809478879
+"Noise on AQI (sd 20%, 7 readings)",Augmented + Edge,10,11.438139630943382
+"All seven kinds, 10%",Clean + OFF,1,18.15619821276324
+"All seven kinds, 10%",Clean + OFF,2,18.57419185972556
+"All seven kinds, 10%",Clean + OFF,3,17.278961637619147
+"All seven kinds, 10%",Clean + OFF,4,14.707107227205448
+"All seven kinds, 10%",Clean + OFF,5,18.14751208191063
+"All seven kinds, 10%",Clean + OFF,6,16.238729369816305
+"All seven kinds, 10%",Clean + OFF,7,16.779114193832637
+"All seven kinds, 10%",Clean + OFF,8,15.612770008686468
+"All seven kinds, 10%",Clean + OFF,9,19.965288319249762
+"All seven kinds, 10%",Clean + OFF,10,16.039962447717564
+"All seven kinds, 10%",Clean + Edge,1,14.808470224807238
+"All seven kinds, 10%",Clean + Edge,2,15.649042631636704
+"All seven kinds, 10%",Clean + Edge,3,14.80126221070099
+"All seven kinds, 10%",Clean + Edge,4,10.73745409821257
+"All seven kinds, 10%",Clean + Edge,5,15.326530849487735
+"All seven kinds, 10%",Clean + Edge,6,12.1806516426217
+"All seven kinds, 10%",Clean + Edge,7,13.65435003945629
+"All seven kinds, 10%",Clean + Edge,8,15.094997623116582
+"All seven kinds, 10%",Clean + Edge,9,14.779410621508223
+"All seven kinds, 10%",Clean + Edge,10,15.47384932008027
+"All seven kinds, 10%",Clean + Hampel + cross-check,1,14.969348622836598
+"All seven kinds, 10%",Clean + Hampel + cross-check,2,16.13311481135027
+"All seven kinds, 10%",Clean + Hampel + cross-check,3,14.727313056878764
+"All seven kinds, 10%",Clean + Hampel + cross-check,4,13.269299110269747
+"All seven kinds, 10%",Clean + Hampel + cross-check,5,15.617874774399619
+"All seven kinds, 10%",Clean + Hampel + cross-check,6,12.410010685409182
+"All seven kinds, 10%",Clean + Hampel + cross-check,7,13.178665843569252
+"All seven kinds, 10%",Clean + Hampel + cross-check,8,15.18891549749438
+"All seven kinds, 10%",Clean + Hampel + cross-check,9,15.872460600083246
+"All seven kinds, 10%",Clean + Hampel + cross-check,10,15.491100968844425
+"All seven kinds, 10%",Augmented + OFF,1,14.801613494224842
+"All seven kinds, 10%",Augmented + OFF,2,15.484152738684564
+"All seven kinds, 10%",Augmented + OFF,3,15.080739175428596
+"All seven kinds, 10%",Augmented + OFF,4,11.269263006768044
+"All seven kinds, 10%",Augmented + OFF,5,15.246208526676485
+"All seven kinds, 10%",Augmented + OFF,6,12.581017996982558
+"All seven kinds, 10%",Augmented + OFF,7,13.924557714471254
+"All seven kinds, 10%",Augmented + OFF,8,15.408376280484505
+"All seven kinds, 10%",Augmented + OFF,9,15.298420892707256
+"All seven kinds, 10%",Augmented + OFF,10,16.203876737426008
+"All seven kinds, 10%",Augmented + Edge,1,14.842893212836936
+"All seven kinds, 10%",Augmented + Edge,2,15.40084907948511
+"All seven kinds, 10%",Augmented + Edge,3,14.723433611736157
+"All seven kinds, 10%",Augmented + Edge,4,11.018820786893025
+"All seven kinds, 10%",Augmented + Edge,5,14.897145302191742
+"All seven kinds, 10%",Augmented + Edge,6,11.953497456138736
+"All seven kinds, 10%",Augmented + Edge,7,13.123792128246942
+"All seven kinds, 10%",Augmented + Edge,8,15.430364870520934
+"All seven kinds, 10%",Augmented + Edge,9,14.783757052369646
+"All seven kinds, 10%",Augmented + Edge,10,16.177442688282603

@@ -1,0 +1,5 @@
+Subset,Rows,RF RMSE,RF MAE,Persistence RMSE,Persistence MAE
+Monsoon,152,8.542,6.207,9.742,6.796
+Post-monsoon,61,15.213,10.325,16.355,10.902
+Summer,97,8.161,6.336,9.85,7.392
+Winter,91,10.065,8.094,11.591,8.791

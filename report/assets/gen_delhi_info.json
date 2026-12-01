@@ -1,0 +1,39 @@
+{
+ "city": "Delhi",
+ "cutoff": "2019-05-27",
+ "test days": 401,
+ "persistence RMSE": 45.00329719148074,
+ "edge ratios": {
+  "AQI": 2.0,
+  "PM2.5": 2.5,
+  "PM10": 3.0,
+  "NO": 5.0,
+  "NO2": 2.0,
+  "NOx": 3.0,
+  "NH3": 2.5,
+  "CO": 2.0,
+  "SO2": 2.0,
+  "O3": 2.0
+ },
+ "cross-check tolerance": 100,
+ "hampel t": {
+  "AQI": 10.0,
+  "PM2.5": 15.0,
+  "PM10": 15.0,
+  "NO": 15.0,
+  "NO2": 15.0,
+  "NOx": 15.0,
+  "NH3": 15.0,
+  "CO": 15.0,
+  "SO2": 15.0,
+  "O3": 15.0
+ },
+ "training readings": 1597,
+ "RMSE, no faults": {
+  "Repair OFF (naive)": 33.24871532215292,
+  "Hampel (calibrated)": 36.131358900683146,
+  "Hampel (cal.) + cross-check": 36.131358900683146,
+  "Edge (recalibrated)": 35.33110372637247,
+  "Edge (Bengaluru settings)": 35.59541904315575
+ }
+}

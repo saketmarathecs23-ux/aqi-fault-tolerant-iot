@@ -1,0 +1,201 @@
+Setting,Fault rate,Method,Seed,RMSE
+Delhi,10%,Repair OFF (naive),1,53.22453538273706
+Delhi,10%,Repair OFF (naive),2,38.776895256526934
+Delhi,10%,Repair OFF (naive),3,37.8166557443052
+Delhi,10%,Repair OFF (naive),4,47.28196807900386
+Delhi,10%,Repair OFF (naive),5,48.508284766213905
+Delhi,10%,Repair OFF (naive),6,40.13482458478387
+Delhi,10%,Repair OFF (naive),7,48.94284032053
+Delhi,10%,Repair OFF (naive),8,44.53217293286052
+Delhi,10%,Repair OFF (naive),9,47.112417387243305
+Delhi,10%,Repair OFF (naive),10,44.355324586818156
+Delhi,10%,Repair OFF (naive),11,39.60839316486146
+Delhi,10%,Repair OFF (naive),12,46.065447782085975
+Delhi,10%,Repair OFF (naive),13,38.12231966785148
+Delhi,10%,Repair OFF (naive),14,43.62850096706757
+Delhi,10%,Repair OFF (naive),15,45.289372201601566
+Delhi,10%,Repair OFF (naive),16,47.626016483349936
+Delhi,10%,Repair OFF (naive),17,36.9565332384207
+Delhi,10%,Repair OFF (naive),18,41.0318187113136
+Delhi,10%,Repair OFF (naive),19,40.61519343138511
+Delhi,10%,Repair OFF (naive),20,40.14120105337509
+Delhi,10%,Hampel (calibrated),1,64.54551472225315
+Delhi,10%,Hampel (calibrated),2,40.94432854300953
+Delhi,10%,Hampel (calibrated),3,39.26535744789829
+Delhi,10%,Hampel (calibrated),4,58.2818043861567
+Delhi,10%,Hampel (calibrated),5,58.70372280101368
+Delhi,10%,Hampel (calibrated),6,45.517765701442016
+Delhi,10%,Hampel (calibrated),7,46.1859906206792
+Delhi,10%,Hampel (calibrated),8,55.60632044172076
+Delhi,10%,Hampel (calibrated),9,48.24635802478629
+Delhi,10%,Hampel (calibrated),10,52.42609088206523
+Delhi,10%,Hampel (calibrated),11,42.8122100048427
+Delhi,10%,Hampel (calibrated),12,46.11694590049873
+Delhi,10%,Hampel (calibrated),13,48.021109435034624
+Delhi,10%,Hampel (calibrated),14,50.83221398560468
+Delhi,10%,Hampel (calibrated),15,43.8548825105309
+Delhi,10%,Hampel (calibrated),16,58.62675301921521
+Delhi,10%,Hampel (calibrated),17,38.574412539991926
+Delhi,10%,Hampel (calibrated),18,49.610752521109
+Delhi,10%,Hampel (calibrated),19,46.07033370232834
+Delhi,10%,Hampel (calibrated),20,44.699835635022254
+Delhi,10%,Hampel (cal.) + cross-check,1,62.55234713507745
+Delhi,10%,Hampel (cal.) + cross-check,2,38.64712743177919
+Delhi,10%,Hampel (cal.) + cross-check,3,39.11364229592236
+Delhi,10%,Hampel (cal.) + cross-check,4,55.71250921006248
+Delhi,10%,Hampel (cal.) + cross-check,5,55.36892419959006
+Delhi,10%,Hampel (cal.) + cross-check,6,45.304564327204446
+Delhi,10%,Hampel (cal.) + cross-check,7,43.823444549772475
+Delhi,10%,Hampel (cal.) + cross-check,8,54.4374383302301
+Delhi,10%,Hampel (cal.) + cross-check,9,47.36224623267449
+Delhi,10%,Hampel (cal.) + cross-check,10,51.280399977188644
+Delhi,10%,Hampel (cal.) + cross-check,11,42.8122100048427
+Delhi,10%,Hampel (cal.) + cross-check,12,45.18926546445469
+Delhi,10%,Hampel (cal.) + cross-check,13,48.021109435034624
+Delhi,10%,Hampel (cal.) + cross-check,14,50.83221398560468
+Delhi,10%,Hampel (cal.) + cross-check,15,43.8548825105309
+Delhi,10%,Hampel (cal.) + cross-check,16,57.43944447347525
+Delhi,10%,Hampel (cal.) + cross-check,17,38.35823992409992
+Delhi,10%,Hampel (cal.) + cross-check,18,46.351759274518294
+Delhi,10%,Hampel (cal.) + cross-check,19,45.927982783441614
+Delhi,10%,Hampel (cal.) + cross-check,20,43.248097756301995
+Delhi,10%,Edge (recalibrated),1,53.09638134769121
+Delhi,10%,Edge (recalibrated),2,37.96609766220069
+Delhi,10%,Edge (recalibrated),3,36.78651961231223
+Delhi,10%,Edge (recalibrated),4,42.89858126734057
+Delhi,10%,Edge (recalibrated),5,48.41606908363402
+Delhi,10%,Edge (recalibrated),6,40.79892708374252
+Delhi,10%,Edge (recalibrated),7,40.279129133654145
+Delhi,10%,Edge (recalibrated),8,49.73395220628817
+Delhi,10%,Edge (recalibrated),9,43.269282375108304
+Delhi,10%,Edge (recalibrated),10,42.327044652060884
+Delhi,10%,Edge (recalibrated),11,39.61060658290071
+Delhi,10%,Edge (recalibrated),12,41.33178394290214
+Delhi,10%,Edge (recalibrated),13,39.57417095446432
+Delhi,10%,Edge (recalibrated),14,44.84584622838719
+Delhi,10%,Edge (recalibrated),15,36.510306297812676
+Delhi,10%,Edge (recalibrated),16,43.57119043485299
+Delhi,10%,Edge (recalibrated),17,37.937628798665536
+Delhi,10%,Edge (recalibrated),18,36.536475043488956
+Delhi,10%,Edge (recalibrated),19,44.59255794834558
+Delhi,10%,Edge (recalibrated),20,37.37285091945596
+Delhi,10%,Edge (Bengaluru settings),1,51.03722143148453
+Delhi,10%,Edge (Bengaluru settings),2,36.91538130046341
+Delhi,10%,Edge (Bengaluru settings),3,37.194166336622054
+Delhi,10%,Edge (Bengaluru settings),4,42.96968418376923
+Delhi,10%,Edge (Bengaluru settings),5,46.567481664419915
+Delhi,10%,Edge (Bengaluru settings),6,40.784372454822275
+Delhi,10%,Edge (Bengaluru settings),7,40.40316198722675
+Delhi,10%,Edge (Bengaluru settings),8,43.76850479334868
+Delhi,10%,Edge (Bengaluru settings),9,44.785968204393974
+Delhi,10%,Edge (Bengaluru settings),10,43.87351954433314
+Delhi,10%,Edge (Bengaluru settings),11,39.26431284137336
+Delhi,10%,Edge (Bengaluru settings),12,40.70348163571916
+Delhi,10%,Edge (Bengaluru settings),13,39.17658801985958
+Delhi,10%,Edge (Bengaluru settings),14,43.283018928398576
+Delhi,10%,Edge (Bengaluru settings),15,36.605555743415366
+Delhi,10%,Edge (Bengaluru settings),16,44.76792399227994
+Delhi,10%,Edge (Bengaluru settings),17,37.88092603944609
+Delhi,10%,Edge (Bengaluru settings),18,36.43352168582419
+Delhi,10%,Edge (Bengaluru settings),19,42.29001005850117
+Delhi,10%,Edge (Bengaluru settings),20,37.26955650002062
+Delhi,20%,Repair OFF (naive),1,50.831751917404134
+Delhi,20%,Repair OFF (naive),2,48.342468736207245
+Delhi,20%,Repair OFF (naive),3,60.80293258376225
+Delhi,20%,Repair OFF (naive),4,61.36696631271938
+Delhi,20%,Repair OFF (naive),5,51.18052200221245
+Delhi,20%,Repair OFF (naive),6,48.80494828454751
+Delhi,20%,Repair OFF (naive),7,47.75987864742183
+Delhi,20%,Repair OFF (naive),8,76.64650620349977
+Delhi,20%,Repair OFF (naive),9,49.94988483295469
+Delhi,20%,Repair OFF (naive),10,54.3187239811251
+Delhi,20%,Repair OFF (naive),11,43.719493043806914
+Delhi,20%,Repair OFF (naive),12,55.59841919140815
+Delhi,20%,Repair OFF (naive),13,48.19372582650049
+Delhi,20%,Repair OFF (naive),14,56.14255213327415
+Delhi,20%,Repair OFF (naive),15,44.336722700971514
+Delhi,20%,Repair OFF (naive),16,56.80327058477515
+Delhi,20%,Repair OFF (naive),17,48.678057845255445
+Delhi,20%,Repair OFF (naive),18,56.075372798927106
+Delhi,20%,Repair OFF (naive),19,48.471673336315135
+Delhi,20%,Repair OFF (naive),20,56.44597138446782
+Delhi,20%,Hampel (calibrated),1,54.15825744981092
+Delhi,20%,Hampel (calibrated),2,50.213336298308064
+Delhi,20%,Hampel (calibrated),3,60.52101631477339
+Delhi,20%,Hampel (calibrated),4,56.67876956433231
+Delhi,20%,Hampel (calibrated),5,57.35902024793479
+Delhi,20%,Hampel (calibrated),6,59.05466754818736
+Delhi,20%,Hampel (calibrated),7,55.92589010670222
+Delhi,20%,Hampel (calibrated),8,49.71053290659692
+Delhi,20%,Hampel (calibrated),9,47.851888919139604
+Delhi,20%,Hampel (calibrated),10,53.37704988442214
+Delhi,20%,Hampel (calibrated),11,52.36953144425461
+Delhi,20%,Hampel (calibrated),12,55.625643418621785
+Delhi,20%,Hampel (calibrated),13,47.23096367441031
+Delhi,20%,Hampel (calibrated),14,61.093090126131294
+Delhi,20%,Hampel (calibrated),15,50.131716710945916
+Delhi,20%,Hampel (calibrated),16,62.31576822233399
+Delhi,20%,Hampel (calibrated),17,57.057397187529176
+Delhi,20%,Hampel (calibrated),18,53.017607116895576
+Delhi,20%,Hampel (calibrated),19,54.993834766673075
+Delhi,20%,Hampel (calibrated),20,64.80788394802325
+Delhi,20%,Hampel (cal.) + cross-check,1,52.30698942617921
+Delhi,20%,Hampel (cal.) + cross-check,2,47.723143691797276
+Delhi,20%,Hampel (cal.) + cross-check,3,59.57270449844754
+Delhi,20%,Hampel (cal.) + cross-check,4,50.88851198325929
+Delhi,20%,Hampel (cal.) + cross-check,5,54.562443043706864
+Delhi,20%,Hampel (cal.) + cross-check,6,59.006361864833615
+Delhi,20%,Hampel (cal.) + cross-check,7,55.036247399377494
+Delhi,20%,Hampel (cal.) + cross-check,8,47.61761544649705
+Delhi,20%,Hampel (cal.) + cross-check,9,47.610672789473725
+Delhi,20%,Hampel (cal.) + cross-check,10,51.9655485355538
+Delhi,20%,Hampel (cal.) + cross-check,11,51.68714413556116
+Delhi,20%,Hampel (cal.) + cross-check,12,53.30104740225146
+Delhi,20%,Hampel (cal.) + cross-check,13,47.126013014241444
+Delhi,20%,Hampel (cal.) + cross-check,14,60.315774738923885
+Delhi,20%,Hampel (cal.) + cross-check,15,49.714057384415405
+Delhi,20%,Hampel (cal.) + cross-check,16,62.212247793831544
+Delhi,20%,Hampel (cal.) + cross-check,17,54.601036379844636
+Delhi,20%,Hampel (cal.) + cross-check,18,52.82693578576856
+Delhi,20%,Hampel (cal.) + cross-check,19,54.00374220084901
+Delhi,20%,Hampel (cal.) + cross-check,20,60.336335266810224
+Delhi,20%,Edge (recalibrated),1,43.654580366441216
+Delhi,20%,Edge (recalibrated),2,40.71203066460099
+Delhi,20%,Edge (recalibrated),3,53.18161503804546
+Delhi,20%,Edge (recalibrated),4,48.49097711786582
+Delhi,20%,Edge (recalibrated),5,44.4872770430293
+Delhi,20%,Edge (recalibrated),6,43.29058542033028
+Delhi,20%,Edge (recalibrated),7,41.18430843291237
+Delhi,20%,Edge (recalibrated),8,40.38575477693519
+Delhi,20%,Edge (recalibrated),9,41.58318870100803
+Delhi,20%,Edge (recalibrated),10,46.481582072312655
+Delhi,20%,Edge (recalibrated),11,40.965732522253134
+Delhi,20%,Edge (recalibrated),12,44.60145576292404
+Delhi,20%,Edge (recalibrated),13,40.45745958839524
+Delhi,20%,Edge (recalibrated),14,49.91634853617138
+Delhi,20%,Edge (recalibrated),15,41.14497926710226
+Delhi,20%,Edge (recalibrated),16,49.07752448144601
+Delhi,20%,Edge (recalibrated),17,42.58983503656003
+Delhi,20%,Edge (recalibrated),18,41.21862360460202
+Delhi,20%,Edge (recalibrated),19,42.930728410955965
+Delhi,20%,Edge (recalibrated),20,46.47326523103809
+Delhi,20%,Edge (Bengaluru settings),1,43.94349035921162
+Delhi,20%,Edge (Bengaluru settings),2,40.79672331027777
+Delhi,20%,Edge (Bengaluru settings),3,54.17578161150015
+Delhi,20%,Edge (Bengaluru settings),4,49.166221886205484
+Delhi,20%,Edge (Bengaluru settings),5,46.84678335846457
+Delhi,20%,Edge (Bengaluru settings),6,42.93757473576641
+Delhi,20%,Edge (Bengaluru settings),7,41.448648006552304
+Delhi,20%,Edge (Bengaluru settings),8,41.46343361919953
+Delhi,20%,Edge (Bengaluru settings),9,42.325722709338706
+Delhi,20%,Edge (Bengaluru settings),10,46.71760330209343
+Delhi,20%,Edge (Bengaluru settings),11,41.08577382559419
+Delhi,20%,Edge (Bengaluru settings),12,44.69773382652562
+Delhi,20%,Edge (Bengaluru settings),13,40.41028808644435
+Delhi,20%,Edge (Bengaluru settings),14,51.71551703907111
+Delhi,20%,Edge (Bengaluru settings),15,41.21305716166871
+Delhi,20%,Edge (Bengaluru settings),16,45.82533884135705
+Delhi,20%,Edge (Bengaluru settings),17,42.965523857351705
+Delhi,20%,Edge (Bengaluru settings),18,41.55586095082245
+Delhi,20%,Edge (Bengaluru settings),19,43.05185076294297
+Delhi,20%,Edge (Bengaluru settings),20,47.161447502025254

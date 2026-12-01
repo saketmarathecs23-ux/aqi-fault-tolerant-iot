@@ -1,0 +1,121 @@
+Setting,Fault,Method,Seed,RMSE
+Delhi,No faults,Edge (recalibrated),1,35.33110372637247
+Delhi,No faults,Edge (recalibrated),2,35.33110372637247
+Delhi,No faults,Edge (recalibrated),3,35.33110372637247
+Delhi,No faults,Edge (recalibrated),4,35.33110372637247
+Delhi,No faults,Edge (recalibrated),5,35.33110372637247
+Delhi,No faults,Edge (recalibrated),6,35.33110372637247
+Delhi,No faults,Edge (recalibrated),7,35.33110372637247
+Delhi,No faults,Edge (recalibrated),8,35.33110372637247
+Delhi,No faults,Edge (recalibrated),9,35.33110372637247
+Delhi,No faults,Edge (recalibrated),10,35.33110372637247
+Delhi,No faults,Edge + both (recalibrated),1,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),2,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),3,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),4,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),5,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),6,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),7,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),8,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),9,35.340262378060025
+Delhi,No faults,Edge + both (recalibrated),10,35.340262378060025
+Delhi,No faults,Edge + both (Bengaluru settings),1,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),2,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),3,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),4,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),5,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),6,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),7,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),8,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),9,35.80439160012863
+Delhi,No faults,Edge + both (Bengaluru settings),10,35.80439160012863
+Delhi,"Stuck, 7 readings",Edge (recalibrated),1,63.77714299919408
+Delhi,"Stuck, 7 readings",Edge (recalibrated),2,58.19021243145581
+Delhi,"Stuck, 7 readings",Edge (recalibrated),3,57.68419167935656
+Delhi,"Stuck, 7 readings",Edge (recalibrated),4,77.3085871536485
+Delhi,"Stuck, 7 readings",Edge (recalibrated),5,64.9001344571497
+Delhi,"Stuck, 7 readings",Edge (recalibrated),6,61.30252596722743
+Delhi,"Stuck, 7 readings",Edge (recalibrated),7,51.29661134007842
+Delhi,"Stuck, 7 readings",Edge (recalibrated),8,56.79303480890492
+Delhi,"Stuck, 7 readings",Edge (recalibrated),9,60.90166238123558
+Delhi,"Stuck, 7 readings",Edge (recalibrated),10,62.673705316939845
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),1,61.575798452900464
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),2,77.11100222343595
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),3,52.283078258596376
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),4,53.03227033851047
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),5,69.14788006345043
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),6,54.78595635200677
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),7,50.943119389713594
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),8,55.18884234055172
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),9,59.49726920691235
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),10,59.99450795365354
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),1,61.87325093575658
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),2,77.71454858628515
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),3,52.83290707456977
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),4,54.06507109291355
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),5,68.54319790551585
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),6,54.7041118905213
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),7,51.30804352862874
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),8,55.36327341594947
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),9,59.436125039098414
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),10,59.94903504326366
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),1,40.64331362544593
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),2,39.59929411242068
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),3,40.41028223468358
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),4,41.016072415384194
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),5,40.34797890070296
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),6,39.90437579053105
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),7,40.64909239185785
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),8,39.9366473258076
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),9,40.38623898219766
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),10,39.777130678318166
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),1,36.6912555638312
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),2,37.64336151414732
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),3,36.20933532203872
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),4,38.553394236689144
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),5,36.77564122444132
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),6,37.82272830170424
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),7,36.24446756561218
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),8,36.88399272569372
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),9,38.86568212616587
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),10,37.68192316670086
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),1,36.38440278758848
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),2,36.67503435683208
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),3,35.38718673351582
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),4,36.6567105460223
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),5,36.41940232158329
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),6,35.750954865785914
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),7,34.84777464656754
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),8,36.05903347999252
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),9,36.5313267191031
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),10,35.9797342922117
+Delhi,"All seven kinds, 10%",Edge (recalibrated),1,47.48833006927154
+Delhi,"All seven kinds, 10%",Edge (recalibrated),2,44.59260199146353
+Delhi,"All seven kinds, 10%",Edge (recalibrated),3,42.9444343986848
+Delhi,"All seven kinds, 10%",Edge (recalibrated),4,43.05747757213968
+Delhi,"All seven kinds, 10%",Edge (recalibrated),5,40.038057605956055
+Delhi,"All seven kinds, 10%",Edge (recalibrated),6,41.8514708109512
+Delhi,"All seven kinds, 10%",Edge (recalibrated),7,44.22751784847762
+Delhi,"All seven kinds, 10%",Edge (recalibrated),8,41.124404170656646
+Delhi,"All seven kinds, 10%",Edge (recalibrated),9,44.36990226649532
+Delhi,"All seven kinds, 10%",Edge (recalibrated),10,46.193205489730396
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),1,47.46786376617017
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),2,44.35285124533734
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),3,41.7165500558961
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),4,43.97643828732498
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),5,40.15097775027144
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),6,41.75478768298758
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),7,43.266013044024355
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),8,42.73080478917024
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),9,42.784947124029394
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),10,43.35737760051933
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),1,47.19821260524254
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),2,43.51607524654358
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),3,41.27123335319367
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),4,44.73939751313048
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),5,40.44476151920131
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),6,41.83324057591396
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),7,42.58460183776614
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),8,43.61703530677685
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),9,42.264222154746584
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),10,43.18640269870672

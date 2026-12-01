@@ -1,0 +1,13 @@
+Scenario,Fault rate,Edge vs,Edge RMSE,Rival RMSE,n seeds,mean diff,CI low,CI high,p (paired t),p (Wilcoxon),a better in seeds,p Holm (paired t),p Holm (Wilcoxon)
+A: spikes on AQI,10%,Hampel (calibrated),10.9832,11.9405,20,-0.9573,-1.5058,-0.4087,0.0017,0.0,18,0.0034,0.0001
+A: spikes on AQI,20%,Hampel (calibrated),11.8882,13.829,20,-1.9408,-2.5125,-1.3692,0.0,0.0,19,0.0,0.0
+A: spikes on AQI,10%,Hampel (t=3),10.9832,13.3684,20,-2.3852,-2.7985,-1.972,0.0,0.0,20,0.0,0.0
+A: spikes on AQI,20%,Hampel (t=3),11.8882,14.2701,20,-2.3819,-2.9338,-1.83,0.0,0.0,18,0.0,0.0
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,10.7679,11.7885,20,-1.0206,-1.5456,-0.4956,0.0007,0.0,19,0.0025,0.0
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,11.6851,13.0941,20,-1.409,-2.1305,-0.6875,0.0006,0.0003,18,0.0025,0.0006
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),10.7679,13.3142,20,-2.5463,-3.6002,-1.4923,0.0001,0.0,20,0.0004,0.0
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),11.6851,14.913,20,-3.2279,-3.8834,-2.5724,0.0,0.0,20,0.0,0.0
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),10.7679,12.9827,20,-2.2148,-2.6152,-1.8145,0.0,0.0,20,0.0,0.0
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),11.6851,14.0334,20,-2.3483,-2.9878,-1.7088,0.0,0.0,19,0.0,0.0
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",10.7679,11.3752,20,-0.6073,-0.9865,-0.228,0.0034,0.0007,15,0.0034,0.0007
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",11.6851,12.87,20,-1.1849,-1.7178,-0.652,0.0002,0.0,19,0.0009,0.0001

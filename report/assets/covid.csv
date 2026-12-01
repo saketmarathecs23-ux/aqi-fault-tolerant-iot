@@ -1,0 +1,5 @@
+Subset,Rows,RF RMSE,RF MAE,Persistence RMSE,Persistence MAE
+Full test set,401,10.097,7.293,11.429,8.017
+Excluding 2020,219,11.074,7.664,12.202,8.247
+2020 only,182,8.78,6.847,10.424,7.742
+From lockdown (25 Mar 2020),98,6.889,5.483,7.823,6.153

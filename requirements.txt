@@ -1,0 +1,20 @@
+# Exact versions the results in report/ were produced with (Python 3.13.0, Windows).
+# Pinned so a future pandas / scikit-learn release cannot silently change the numbers.
+pandas==3.1.1
+scipy==1.18.1
+numpy==2.5.5
+scikit-learn==1.9.1
+paho-mqtt==2.2.0
+requests==2.34.2
+matplotlib==3.11.2
+shap==0.54.1
+joblib==1.6.0
+streamlit==1.67.0
+pytest==9.2.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+# pure-Python MQTT broker: used by src.local_broker, the demo (when Mosquitto is absent) and the broker tests
+amqtt==0.12.2
+# only for the optional LSTM/MLP comparison (src/train_dl.py); CPU build is enough
+torch==2.15.0

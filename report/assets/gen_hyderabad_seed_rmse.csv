@@ -1,0 +1,201 @@
+Setting,Fault rate,Method,Seed,RMSE
+Hyderabad,10%,Repair OFF (naive),1,23.45200158949372
+Hyderabad,10%,Repair OFF (naive),2,22.664090407844803
+Hyderabad,10%,Repair OFF (naive),3,16.576274957265063
+Hyderabad,10%,Repair OFF (naive),4,19.64782837016197
+Hyderabad,10%,Repair OFF (naive),5,15.385667017181643
+Hyderabad,10%,Repair OFF (naive),6,14.558271016419882
+Hyderabad,10%,Repair OFF (naive),7,16.048775261884746
+Hyderabad,10%,Repair OFF (naive),8,16.954170681318264
+Hyderabad,10%,Repair OFF (naive),9,19.535893988442933
+Hyderabad,10%,Repair OFF (naive),10,18.193488778000003
+Hyderabad,10%,Repair OFF (naive),11,18.320662896442567
+Hyderabad,10%,Repair OFF (naive),12,19.36339038545294
+Hyderabad,10%,Repair OFF (naive),13,16.043674002508066
+Hyderabad,10%,Repair OFF (naive),14,20.463370203239077
+Hyderabad,10%,Repair OFF (naive),15,23.732994901114374
+Hyderabad,10%,Repair OFF (naive),16,19.611208653799054
+Hyderabad,10%,Repair OFF (naive),17,17.954184330541512
+Hyderabad,10%,Repair OFF (naive),18,20.425385098485815
+Hyderabad,10%,Repair OFF (naive),19,16.422915635783127
+Hyderabad,10%,Repair OFF (naive),20,23.60298059472812
+Hyderabad,10%,Hampel (calibrated),1,17.032786106685826
+Hyderabad,10%,Hampel (calibrated),2,15.136555106719399
+Hyderabad,10%,Hampel (calibrated),3,13.955174033105584
+Hyderabad,10%,Hampel (calibrated),4,15.349037071667768
+Hyderabad,10%,Hampel (calibrated),5,17.358019081505677
+Hyderabad,10%,Hampel (calibrated),6,13.728226330885573
+Hyderabad,10%,Hampel (calibrated),7,15.76848557152688
+Hyderabad,10%,Hampel (calibrated),8,18.06868773414149
+Hyderabad,10%,Hampel (calibrated),9,19.039761121233006
+Hyderabad,10%,Hampel (calibrated),10,15.142035115248591
+Hyderabad,10%,Hampel (calibrated),11,14.185621546687175
+Hyderabad,10%,Hampel (calibrated),12,16.3353178680543
+Hyderabad,10%,Hampel (calibrated),13,16.195319649627667
+Hyderabad,10%,Hampel (calibrated),14,16.7255377109586
+Hyderabad,10%,Hampel (calibrated),15,19.414714813204604
+Hyderabad,10%,Hampel (calibrated),16,18.61271258309084
+Hyderabad,10%,Hampel (calibrated),17,15.507934159093953
+Hyderabad,10%,Hampel (calibrated),18,18.557190997513725
+Hyderabad,10%,Hampel (calibrated),19,18.53244866924779
+Hyderabad,10%,Hampel (calibrated),20,22.939285368488655
+Hyderabad,10%,Hampel (cal.) + cross-check,1,15.773767691788596
+Hyderabad,10%,Hampel (cal.) + cross-check,2,15.123967803446977
+Hyderabad,10%,Hampel (cal.) + cross-check,3,14.486807348657166
+Hyderabad,10%,Hampel (cal.) + cross-check,4,15.788056036256966
+Hyderabad,10%,Hampel (cal.) + cross-check,5,16.028960915478123
+Hyderabad,10%,Hampel (cal.) + cross-check,6,14.387261235130206
+Hyderabad,10%,Hampel (cal.) + cross-check,7,15.324540918542708
+Hyderabad,10%,Hampel (cal.) + cross-check,8,15.57788329868123
+Hyderabad,10%,Hampel (cal.) + cross-check,9,18.464730039292213
+Hyderabad,10%,Hampel (cal.) + cross-check,10,15.799232300077762
+Hyderabad,10%,Hampel (cal.) + cross-check,11,14.863689215912444
+Hyderabad,10%,Hampel (cal.) + cross-check,12,15.593662677854848
+Hyderabad,10%,Hampel (cal.) + cross-check,13,16.744751152141145
+Hyderabad,10%,Hampel (cal.) + cross-check,14,16.62768499308988
+Hyderabad,10%,Hampel (cal.) + cross-check,15,18.801917413131992
+Hyderabad,10%,Hampel (cal.) + cross-check,16,17.9585191805895
+Hyderabad,10%,Hampel (cal.) + cross-check,17,14.841549498660745
+Hyderabad,10%,Hampel (cal.) + cross-check,18,15.892736689720182
+Hyderabad,10%,Hampel (cal.) + cross-check,19,17.090661531842763
+Hyderabad,10%,Hampel (cal.) + cross-check,20,15.382579284660872
+Hyderabad,10%,Edge (recalibrated),1,13.464821163964864
+Hyderabad,10%,Edge (recalibrated),2,13.545650245965858
+Hyderabad,10%,Edge (recalibrated),3,13.023998379550102
+Hyderabad,10%,Edge (recalibrated),4,12.91816550202295
+Hyderabad,10%,Edge (recalibrated),5,13.131629046749927
+Hyderabad,10%,Edge (recalibrated),6,13.129283459678543
+Hyderabad,10%,Edge (recalibrated),7,13.338292198705757
+Hyderabad,10%,Edge (recalibrated),8,13.35513153591704
+Hyderabad,10%,Edge (recalibrated),9,14.251290544002535
+Hyderabad,10%,Edge (recalibrated),10,12.827880755926884
+Hyderabad,10%,Edge (recalibrated),11,13.10363272478418
+Hyderabad,10%,Edge (recalibrated),12,13.338124129698743
+Hyderabad,10%,Edge (recalibrated),13,14.029024929101332
+Hyderabad,10%,Edge (recalibrated),14,12.630525064461494
+Hyderabad,10%,Edge (recalibrated),15,13.17283207449495
+Hyderabad,10%,Edge (recalibrated),16,15.337969631163174
+Hyderabad,10%,Edge (recalibrated),17,13.908799021194106
+Hyderabad,10%,Edge (recalibrated),18,13.445831504610418
+Hyderabad,10%,Edge (recalibrated),19,14.476590205054753
+Hyderabad,10%,Edge (recalibrated),20,12.836705136175608
+Hyderabad,10%,Edge (Bengaluru settings),1,12.748526984491747
+Hyderabad,10%,Edge (Bengaluru settings),2,12.547555248164308
+Hyderabad,10%,Edge (Bengaluru settings),3,12.279719300933783
+Hyderabad,10%,Edge (Bengaluru settings),4,12.289976414210297
+Hyderabad,10%,Edge (Bengaluru settings),5,12.486464699256773
+Hyderabad,10%,Edge (Bengaluru settings),6,12.477095996314482
+Hyderabad,10%,Edge (Bengaluru settings),7,12.827317286384789
+Hyderabad,10%,Edge (Bengaluru settings),8,12.78305798494179
+Hyderabad,10%,Edge (Bengaluru settings),9,13.708964006796824
+Hyderabad,10%,Edge (Bengaluru settings),10,12.750557664690533
+Hyderabad,10%,Edge (Bengaluru settings),11,12.374949512479192
+Hyderabad,10%,Edge (Bengaluru settings),12,12.691886558505205
+Hyderabad,10%,Edge (Bengaluru settings),13,13.512144468206216
+Hyderabad,10%,Edge (Bengaluru settings),14,12.916995440001033
+Hyderabad,10%,Edge (Bengaluru settings),15,12.431647293357141
+Hyderabad,10%,Edge (Bengaluru settings),16,14.932380519112854
+Hyderabad,10%,Edge (Bengaluru settings),17,13.475620255551151
+Hyderabad,10%,Edge (Bengaluru settings),18,12.363601188635169
+Hyderabad,10%,Edge (Bengaluru settings),19,14.852413737434404
+Hyderabad,10%,Edge (Bengaluru settings),20,12.241925195053952
+Hyderabad,20%,Repair OFF (naive),1,23.709118526618127
+Hyderabad,20%,Repair OFF (naive),2,25.931789364706066
+Hyderabad,20%,Repair OFF (naive),3,28.38822473739153
+Hyderabad,20%,Repair OFF (naive),4,24.85367209831524
+Hyderabad,20%,Repair OFF (naive),5,17.656776628541927
+Hyderabad,20%,Repair OFF (naive),6,22.379306816031743
+Hyderabad,20%,Repair OFF (naive),7,21.47104648345681
+Hyderabad,20%,Repair OFF (naive),8,37.62541102038059
+Hyderabad,20%,Repair OFF (naive),9,28.270135756408838
+Hyderabad,20%,Repair OFF (naive),10,25.621450236461076
+Hyderabad,20%,Repair OFF (naive),11,24.91721204278355
+Hyderabad,20%,Repair OFF (naive),12,24.35878758489398
+Hyderabad,20%,Repair OFF (naive),13,26.072713847173805
+Hyderabad,20%,Repair OFF (naive),14,22.162303598914846
+Hyderabad,20%,Repair OFF (naive),15,25.262478798356398
+Hyderabad,20%,Repair OFF (naive),16,20.666945934012638
+Hyderabad,20%,Repair OFF (naive),17,23.69575141980366
+Hyderabad,20%,Repair OFF (naive),18,27.238878323669475
+Hyderabad,20%,Repair OFF (naive),19,21.1727091418761
+Hyderabad,20%,Repair OFF (naive),20,27.96959871439683
+Hyderabad,20%,Hampel (calibrated),1,20.717093301494852
+Hyderabad,20%,Hampel (calibrated),2,19.945872478477366
+Hyderabad,20%,Hampel (calibrated),3,26.36107814842049
+Hyderabad,20%,Hampel (calibrated),4,21.880230142124173
+Hyderabad,20%,Hampel (calibrated),5,19.879193597635428
+Hyderabad,20%,Hampel (calibrated),6,21.07756348688436
+Hyderabad,20%,Hampel (calibrated),7,21.44206896956916
+Hyderabad,20%,Hampel (calibrated),8,19.2710698306802
+Hyderabad,20%,Hampel (calibrated),9,28.1211657236743
+Hyderabad,20%,Hampel (calibrated),10,21.79429818877284
+Hyderabad,20%,Hampel (calibrated),11,20.29003662138777
+Hyderabad,20%,Hampel (calibrated),12,18.73586273684149
+Hyderabad,20%,Hampel (calibrated),13,19.755410663885304
+Hyderabad,20%,Hampel (calibrated),14,19.50447846456202
+Hyderabad,20%,Hampel (calibrated),15,19.636026687629723
+Hyderabad,20%,Hampel (calibrated),16,20.84171747587371
+Hyderabad,20%,Hampel (calibrated),17,18.598791583838246
+Hyderabad,20%,Hampel (calibrated),18,17.87243616058579
+Hyderabad,20%,Hampel (calibrated),19,20.330766435144522
+Hyderabad,20%,Hampel (calibrated),20,22.28938649333751
+Hyderabad,20%,Hampel (cal.) + cross-check,1,17.964443228534027
+Hyderabad,20%,Hampel (cal.) + cross-check,2,17.774445139019107
+Hyderabad,20%,Hampel (cal.) + cross-check,3,19.13688789821709
+Hyderabad,20%,Hampel (cal.) + cross-check,4,16.97310204463098
+Hyderabad,20%,Hampel (cal.) + cross-check,5,17.86756365380276
+Hyderabad,20%,Hampel (cal.) + cross-check,6,20.60080063451521
+Hyderabad,20%,Hampel (cal.) + cross-check,7,20.60692842231694
+Hyderabad,20%,Hampel (cal.) + cross-check,8,16.90264666669549
+Hyderabad,20%,Hampel (cal.) + cross-check,9,20.45289666178987
+Hyderabad,20%,Hampel (cal.) + cross-check,10,20.156526923516704
+Hyderabad,20%,Hampel (cal.) + cross-check,11,20.42618030757601
+Hyderabad,20%,Hampel (cal.) + cross-check,12,17.53572813670106
+Hyderabad,20%,Hampel (cal.) + cross-check,13,20.01203278616178
+Hyderabad,20%,Hampel (cal.) + cross-check,14,18.882752232072935
+Hyderabad,20%,Hampel (cal.) + cross-check,15,17.248127830386885
+Hyderabad,20%,Hampel (cal.) + cross-check,16,18.0807502433967
+Hyderabad,20%,Hampel (cal.) + cross-check,17,18.537883310761007
+Hyderabad,20%,Hampel (cal.) + cross-check,18,17.570147954049276
+Hyderabad,20%,Hampel (cal.) + cross-check,19,18.96210256119155
+Hyderabad,20%,Hampel (cal.) + cross-check,20,20.35493673078387
+Hyderabad,20%,Edge (recalibrated),1,14.355800981500437
+Hyderabad,20%,Edge (recalibrated),2,13.70562961813234
+Hyderabad,20%,Edge (recalibrated),3,14.731965023508076
+Hyderabad,20%,Edge (recalibrated),4,13.671113554606393
+Hyderabad,20%,Edge (recalibrated),5,14.21839530852993
+Hyderabad,20%,Edge (recalibrated),6,16.1848192067632
+Hyderabad,20%,Edge (recalibrated),7,13.396596357008686
+Hyderabad,20%,Edge (recalibrated),8,14.030626820106338
+Hyderabad,20%,Edge (recalibrated),9,15.773313845727236
+Hyderabad,20%,Edge (recalibrated),10,15.834941134187774
+Hyderabad,20%,Edge (recalibrated),11,15.01575495547237
+Hyderabad,20%,Edge (recalibrated),12,13.351348722814654
+Hyderabad,20%,Edge (recalibrated),13,14.90392050381509
+Hyderabad,20%,Edge (recalibrated),14,14.465720230359855
+Hyderabad,20%,Edge (recalibrated),15,13.760195141210371
+Hyderabad,20%,Edge (recalibrated),16,14.729802184060249
+Hyderabad,20%,Edge (recalibrated),17,14.656391407923179
+Hyderabad,20%,Edge (recalibrated),18,14.540655869996916
+Hyderabad,20%,Edge (recalibrated),19,14.420318325577023
+Hyderabad,20%,Edge (recalibrated),20,14.406310067574287
+Hyderabad,20%,Edge (Bengaluru settings),1,13.309107638555762
+Hyderabad,20%,Edge (Bengaluru settings),2,12.989654556559735
+Hyderabad,20%,Edge (Bengaluru settings),3,14.904226448308005
+Hyderabad,20%,Edge (Bengaluru settings),4,13.28094816277228
+Hyderabad,20%,Edge (Bengaluru settings),5,14.305036212289457
+Hyderabad,20%,Edge (Bengaluru settings),6,15.960887164481386
+Hyderabad,20%,Edge (Bengaluru settings),7,13.140583160974014
+Hyderabad,20%,Edge (Bengaluru settings),8,13.757559556481109
+Hyderabad,20%,Edge (Bengaluru settings),9,15.347435022929478
+Hyderabad,20%,Edge (Bengaluru settings),10,16.707096081495106
+Hyderabad,20%,Edge (Bengaluru settings),11,14.374204557846774
+Hyderabad,20%,Edge (Bengaluru settings),12,12.916578291602319
+Hyderabad,20%,Edge (Bengaluru settings),13,14.005063283276465
+Hyderabad,20%,Edge (Bengaluru settings),14,14.188963997213273
+Hyderabad,20%,Edge (Bengaluru settings),15,13.21336513551672
+Hyderabad,20%,Edge (Bengaluru settings),16,14.405789504895301
+Hyderabad,20%,Edge (Bengaluru settings),17,14.426632027550786
+Hyderabad,20%,Edge (Bengaluru settings),18,14.925157570065108
+Hyderabad,20%,Edge (Bengaluru settings),19,14.10029915142232
+Hyderabad,20%,Edge (Bengaluru settings),20,14.080552305996212

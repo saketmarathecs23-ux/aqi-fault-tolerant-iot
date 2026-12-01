@@ -1,0 +1,38 @@
+{
+ "city": "Bengaluru",
+ "cutoff": "2018-07-01",
+ "test days": 182,
+ "persistence RMSE": 17.654342926765192,
+ "edge ratios": {
+  "AQI": 3.0,
+  "PM2.5": 6.0,
+  "PM10": 4.0,
+  "NO": 5.0,
+  "NO2": 2.5,
+  "NOx": 4.0,
+  "NH3": 8.0,
+  "CO": 8.0,
+  "SO2": 4.0,
+  "O3": 6.0
+ },
+ "cross-check tolerance": 300,
+ "hampel t": {
+  "AQI": 15.0,
+  "PM2.5": 30.0,
+  "PM10": 15.0,
+  "NO": 20.0,
+  "NO2": 15.0,
+  "NOx": 15.0,
+  "NH3": 30.0,
+  "CO": 30.0,
+  "SO2": 20.0,
+  "O3": 30.0
+ },
+ "training readings": 1178,
+ "RMSE, no faults": {
+  "Repair OFF (naive)": 14.875846891580936,
+  "Hampel (calibrated)": 15.056557217612955,
+  "Hampel (cal.) + cross-check": 15.056557217612955,
+  "Edge (recalibrated)": 14.875846891580936
+ }
+}

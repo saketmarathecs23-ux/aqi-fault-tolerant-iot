@@ -1,0 +1,45 @@
+Fault,Setup,Stuck readings flagged %,Drift readings flagged %
+"Stuck, 3 readings",Edge,63.8,
+"Stuck, 3 readings",Edge + stuck fix,95.1,
+"Stuck, 3 readings",Edge + AQI check,63.8,
+"Stuck, 3 readings",Edge + both,95.1,
+"Stuck, 7 readings",Edge,83.9,
+"Stuck, 7 readings",Edge + stuck fix,97.6,
+"Stuck, 7 readings",Edge + AQI check,83.9,
+"Stuck, 7 readings",Edge + both,97.6,
+"Stuck, 14 readings",Edge,92.2,
+"Stuck, 14 readings",Edge + stuck fix,98.7,
+"Stuck, 14 readings",Edge + AQI check,92.2,
+"Stuck, 14 readings",Edge + both,98.7,
+"Drift on AQI (+5% per reading, 14)",Edge,,0.0
+"Drift on AQI (+5% per reading, 14)",Edge + stuck fix,,0.0
+"Drift on AQI (+5% per reading, 14)",Edge + AQI check,,22.5
+"Drift on AQI (+5% per reading, 14)",Edge + both,,22.5
+"Drift on AQI, downward (-3% per reading, 14)",Edge,,0.0
+"Drift on AQI, downward (-3% per reading, 14)",Edge + stuck fix,,0.0
+"Drift on AQI, downward (-3% per reading, 14)",Edge + AQI check,,0.0
+"Drift on AQI, downward (-3% per reading, 14)",Edge + both,,0.0
+"Drift on PM2.5 (+5% per reading, 14)",Edge,,4.8
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,,4.8
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,,4.8
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,,4.8
+Drift on AQI and PM2.5 together,Edge,,0.5
+Drift on AQI and PM2.5 together,Edge + stuck fix,,0.5
+Drift on AQI and PM2.5 together,Edge + AQI check,,5.4
+Drift on AQI and PM2.5 together,Edge + both,,5.4
+"Default five kinds, 10%",Edge,66.2,
+"Default five kinds, 10%",Edge + stuck fix,97.1,
+"Default five kinds, 10%",Edge + AQI check,66.2,
+"Default five kinds, 10%",Edge + both,97.1,
+"Default five kinds, 20%",Edge,61.6,
+"Default five kinds, 20%",Edge + stuck fix,92.5,
+"Default five kinds, 20%",Edge + AQI check,61.6,
+"Default five kinds, 20%",Edge + both,92.5,
+"All seven kinds, 10%",Edge,65.1,0.8
+"All seven kinds, 10%",Edge + stuck fix,96.3,0.8
+"All seven kinds, 10%",Edge + AQI check,65.1,4.6
+"All seven kinds, 10%",Edge + both,96.3,4.6
+"All seven kinds, 20%",Edge,62.7,0.4
+"All seven kinds, 20%",Edge + stuck fix,92.6,0.4
+"All seven kinds, 20%",Edge + AQI check,62.7,4.5
+"All seven kinds, 20%",Edge + both,92.6,4.5

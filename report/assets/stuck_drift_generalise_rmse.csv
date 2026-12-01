@@ -1,0 +1,29 @@
+Setting,Fault,Edge (recalibrated),Edge + both (recalibrated),Edge + both (Bengaluru settings)
+Delhi,No faults,35.331,35.34,35.804
+Delhi,"Stuck, 7 readings",61.483,59.356,59.579
+Delhi,"Drift on AQI (+5% per reading, 14)",40.267,37.337,36.069
+Delhi,"All seven kinds, 10%",43.589,43.156,43.066
+Hyderabad,No faults,11.917,11.798,11.917
+Hyderabad,"Stuck, 7 readings",19.916,18.714,18.788
+Hyderabad,"Drift on AQI (+5% per reading, 14)",16.429,12.407,14.663
+Hyderabad,"All seven kinds, 10%",17.134,16.102,16.736
+Fold 2018-07,No faults,14.876,14.876,14.876
+Fold 2018-07,"Stuck, 7 readings",20.267,20.234,19.596
+Fold 2018-07,"Drift on AQI (+5% per reading, 14)",22.617,20.069,18.642
+Fold 2018-07,"All seven kinds, 10%",20.253,20.024,19.604
+Fold 2019-01,No faults,12.325,12.325,12.394
+Fold 2019-01,"Stuck, 7 readings",16.662,16.656,15.384
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",20.281,14.837,14.109
+Fold 2019-01,"All seven kinds, 10%",19.676,18.843,18.778
+Fold 2019-07,No faults,10.955,10.955,10.955
+Fold 2019-07,"Stuck, 7 readings",16.308,14.743,14.778
+Fold 2019-07,"Drift on AQI (+5% per reading, 14)",16.922,13.377,14.742
+Fold 2019-07,"All seven kinds, 10%",14.088,13.321,13.647
+Fold 2020-01,No faults,8.975,8.975,8.975
+Fold 2020-01,"Stuck, 7 readings",13.227,11.132,11.056
+Fold 2020-01,"Drift on AQI (+5% per reading, 14)",16.666,11.999,12.653
+Fold 2020-01,"All seven kinds, 10%",14.602,14.027,14.174
+All 4 rolling windows (per-seed mean),No faults,11.783,11.783,11.8
+All 4 rolling windows (per-seed mean),"Stuck, 7 readings",16.616,15.691,15.203
+All 4 rolling windows (per-seed mean),"Drift on AQI (+5% per reading, 14)",19.121,15.071,15.037
+All 4 rolling windows (per-seed mean),"All seven kinds, 10%",17.154,16.554,16.551

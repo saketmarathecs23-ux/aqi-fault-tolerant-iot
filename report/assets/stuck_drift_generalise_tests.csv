@@ -1,0 +1,57 @@
+Setting,Fault,Tested,Compared with,Tested RMSE,Reference RMSE,n seeds,mean diff,CI low,CI high,p (paired t),p (Wilcoxon),a better in seeds,p Holm (paired t),p Holm (Wilcoxon)
+Delhi,No faults,Edge + both (recalibrated),Edge (recalibrated),35.3403,35.3311,10,0.0092,0.0092,0.0092,1.0,0.002,0,1.0,0.1094
+Delhi,No faults,Edge + both (Bengaluru settings),Edge (recalibrated),35.8044,35.3311,10,0.4733,0.4733,0.4733,1.0,0.002,0,1.0,0.1094
+Delhi,"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),59.356,61.4828,10,-2.1268,-9.6992,5.4456,0.541,0.2324,8,1.0,1.0
+Delhi,"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),59.579,61.4828,10,-1.9038,-9.3716,5.564,0.5783,0.2754,7,1.0,1.0
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),37.3372,40.267,10,-2.9299,-3.6776,-2.1822,0.0,0.002,10,0.0004,0.1094
+Delhi,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),36.0692,40.267,10,-4.1979,-4.7499,-3.6459,0.0,0.002,10,0.0,0.1094
+Delhi,"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),43.1559,43.5887,10,-0.4329,-1.3445,0.4788,0.3107,0.3223,7,1.0,1.0
+Delhi,"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),43.0655,43.5887,10,-0.5232,-1.755,0.7086,0.3617,0.4316,7,1.0,1.0
+Hyderabad,No faults,Edge + both (recalibrated),Edge (recalibrated),11.7983,11.9166,10,-0.1184,-0.1184,-0.1184,1.0,0.002,10,1.0,0.1094
+Hyderabad,No faults,Edge + both (Bengaluru settings),Edge (recalibrated),11.9166,11.9166,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),18.7144,19.916,10,-1.2016,-2.1164,-0.2868,0.0157,0.0195,8,0.4229,0.4297
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),18.7883,19.916,10,-1.1276,-2.0784,-0.1769,0.0251,0.0273,8,0.6522,0.5469
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),12.4073,16.4295,10,-4.0222,-4.3905,-3.6538,0.0,0.002,10,0.0,0.1094
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),14.6625,16.4295,10,-1.7669,-1.9456,-1.5882,0.0,0.002,10,0.0,0.1094
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),16.1021,17.1345,10,-1.0323,-1.2282,-0.8365,0.0,0.002,10,0.0,0.1094
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),16.7362,17.1345,10,-0.3983,-0.6069,-0.1896,0.0019,0.002,10,0.066,0.1094
+Fold 2018-07,No faults,Edge + both (recalibrated),Edge (recalibrated),14.8758,14.8758,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2018-07,No faults,Edge + both (Bengaluru settings),Edge (recalibrated),14.8758,14.8758,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2018-07,"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),20.2337,20.2668,10,-0.033,-0.0722,0.0061,0.0885,0.1055,7,1.0,1.0
+Fold 2018-07,"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),19.5957,20.2668,10,-0.6711,-1.6161,0.2739,0.1426,0.1934,6,1.0,1.0
+Fold 2018-07,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),20.0694,22.6173,10,-2.5479,-3.2691,-1.8266,0.0,0.002,10,0.0009,0.1094
+Fold 2018-07,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),18.6422,22.6173,10,-3.9751,-5.0242,-2.926,0.0,0.002,10,0.0005,0.1094
+Fold 2018-07,"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),20.0237,20.2525,10,-0.2289,-0.5374,0.0796,0.1276,0.0391,7,1.0,0.7422
+Fold 2018-07,"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),19.6044,20.2525,10,-0.6481,-1.2877,-0.0085,0.0476,0.0195,8,1.0,0.4297
+Fold 2019-01,No faults,Edge + both (recalibrated),Edge (recalibrated),12.3251,12.3251,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2019-01,No faults,Edge + both (Bengaluru settings),Edge (recalibrated),12.3939,12.3251,10,0.0688,0.0688,0.0688,1.0,0.002,0,1.0,0.1094
+Fold 2019-01,"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),16.6555,16.6621,10,-0.0066,-0.0148,0.0017,0.1051,0.1055,7,1.0,1.0
+Fold 2019-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),15.3838,16.6621,10,-1.2783,-2.1168,-0.4398,0.0073,0.002,10,0.2114,0.1094
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),14.8374,20.2805,10,-5.4431,-6.2771,-4.6091,0.0,0.002,10,0.0,0.1094
+Fold 2019-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),14.1091,20.2805,10,-6.1714,-6.9857,-5.3571,0.0,0.002,10,0.0,0.1094
+Fold 2019-01,"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),18.8432,19.6756,10,-0.8324,-1.4101,-0.2547,0.0098,0.0039,9,0.2758,0.1094
+Fold 2019-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),18.778,19.6756,10,-0.8976,-1.4622,-0.3329,0.0058,0.002,10,0.1735,0.1094
+Fold 2019-07,No faults,Edge + both (recalibrated),Edge (recalibrated),10.9551,10.9551,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2019-07,No faults,Edge + both (Bengaluru settings),Edge (recalibrated),10.9551,10.9551,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2019-07,"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),14.7434,16.3081,10,-1.5646,-3.2969,0.1676,0.0714,0.1934,6,1.0,1.0
+Fold 2019-07,"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),14.7781,16.3081,10,-1.53,-3.2539,0.194,0.0756,0.1934,6,1.0,1.0
+Fold 2019-07,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),13.3769,16.9219,10,-3.545,-3.895,-3.195,0.0,0.002,10,0.0,0.1094
+Fold 2019-07,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),14.7423,16.9219,10,-2.1796,-2.5626,-1.7966,0.0,0.002,10,0.0,0.1094
+Fold 2019-07,"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),13.3209,14.0876,10,-0.7667,-1.1908,-0.3426,0.0027,0.0039,9,0.0897,0.1094
+Fold 2019-07,"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),13.6471,14.0876,10,-0.4405,-0.7091,-0.1718,0.0049,0.0039,9,0.1504,0.1094
+Fold 2020-01,No faults,Edge + both (recalibrated),Edge (recalibrated),8.9749,8.9749,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2020-01,No faults,Edge + both (Bengaluru settings),Edge (recalibrated),8.9749,8.9749,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+Fold 2020-01,"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),11.1324,13.2266,10,-2.0942,-2.9454,-1.243,0.0003,0.002,10,0.0133,0.1094
+Fold 2020-01,"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),11.0559,13.2266,10,-2.1706,-3.0829,-1.2584,0.0004,0.002,10,0.0159,0.1094
+Fold 2020-01,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),11.9995,16.6661,10,-4.6666,-5.4997,-3.8336,0.0,0.002,10,0.0,0.1094
+Fold 2020-01,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),12.6533,16.6661,10,-4.0128,-4.9924,-3.0332,0.0,0.002,10,0.0003,0.1094
+Fold 2020-01,"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),14.0275,14.6019,10,-0.5744,-0.81,-0.3387,0.0004,0.002,10,0.0138,0.1094
+Fold 2020-01,"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),14.1736,14.6019,10,-0.4283,-0.6339,-0.2227,0.0011,0.002,10,0.0386,0.1094
+All 4 rolling windows (per-seed mean),No faults,Edge + both (recalibrated),Edge (recalibrated),11.7827,11.7827,10,0.0,0.0,0.0,1.0,1.0,0,1.0,1.0
+All 4 rolling windows (per-seed mean),No faults,Edge + both (Bengaluru settings),Edge (recalibrated),11.7999,11.7827,10,0.0172,0.0172,0.0172,1.0,0.002,0,1.0,0.1094
+All 4 rolling windows (per-seed mean),"Stuck, 7 readings",Edge + both (recalibrated),Edge (recalibrated),15.6913,16.6159,10,-0.9246,-1.4616,-0.3876,0.0036,0.002,10,0.1167,0.1094
+All 4 rolling windows (per-seed mean),"Stuck, 7 readings",Edge + both (Bengaluru settings),Edge (recalibrated),15.2034,16.6159,10,-1.4125,-1.8804,-0.9446,0.0001,0.002,10,0.0031,0.1094
+All 4 rolling windows (per-seed mean),"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),Edge (recalibrated),15.0708,19.1215,10,-4.0507,-4.3714,-3.7299,0.0,0.002,10,0.0,0.1094
+All 4 rolling windows (per-seed mean),"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),Edge (recalibrated),15.0367,19.1215,10,-4.0847,-4.4681,-3.7014,0.0,0.002,10,0.0,0.1094
+All 4 rolling windows (per-seed mean),"All seven kinds, 10%",Edge + both (recalibrated),Edge (recalibrated),16.5538,17.1544,10,-0.6006,-0.8364,-0.3647,0.0003,0.002,10,0.0106,0.1094
+All 4 rolling windows (per-seed mean),"All seven kinds, 10%",Edge + both (Bengaluru settings),Edge (recalibrated),16.5508,17.1544,10,-0.6036,-0.8133,-0.3939,0.0001,0.002,10,0.0044,0.1094

@@ -1,0 +1,151 @@
+Fault,Setup,Seed,RMSE,Stuck readings flagged %,Drift readings flagged %
+"Stuck, 7 readings",Repair OFF,1,15.425710773505072,,
+"Stuck, 7 readings",Repair OFF,2,14.703375910130758,,
+"Stuck, 7 readings",Repair OFF,3,15.162771282982867,,
+"Stuck, 7 readings",Repair OFF,4,13.585810020577057,,
+"Stuck, 7 readings",Repair OFF,5,12.61423032415466,,
+"Stuck, 7 readings",Repair OFF,6,13.290154649156783,,
+"Stuck, 7 readings",Repair OFF,7,12.04579118558773,,
+"Stuck, 7 readings",Repair OFF,8,15.866394905012148,,
+"Stuck, 7 readings",Repair OFF,9,16.84158290217617,,
+"Stuck, 7 readings",Repair OFF,10,15.871503838711831,,
+"Stuck, 7 readings",Edge,1,15.425710773505072,84.0,
+"Stuck, 7 readings",Edge,2,14.703375910130758,81.95876288659794,
+"Stuck, 7 readings",Edge,3,15.162771282982867,82.77777777777777,
+"Stuck, 7 readings",Edge,4,13.616922296097425,83.79888268156425,
+"Stuck, 7 readings",Edge,5,12.61423032415466,86.30952380952381,
+"Stuck, 7 readings",Edge,6,13.290897929337948,83.72093023255815,
+"Stuck, 7 readings",Edge,7,12.04579118558773,82.05128205128206,
+"Stuck, 7 readings",Edge,8,15.893043326705513,85.54913294797687,
+"Stuck, 7 readings",Edge,9,16.863758707081683,84.23423423423424,
+"Stuck, 7 readings",Edge,10,15.818525216496564,84.48275862068965,
+"Stuck, 7 readings",Edge + stuck fix,1,14.073451383824361,97.71428571428571,
+"Stuck, 7 readings",Edge + stuck fix,2,15.0082883460209,95.87628865979381,
+"Stuck, 7 readings",Edge + stuck fix,3,12.490719816973506,96.66666666666667,
+"Stuck, 7 readings",Edge + stuck fix,4,14.50941307240702,97.76536312849161,
+"Stuck, 7 readings",Edge + stuck fix,5,12.642457437139162,99.4047619047619,
+"Stuck, 7 readings",Edge + stuck fix,6,11.492515793521413,97.67441860465117,
+"Stuck, 7 readings",Edge + stuck fix,7,12.619644882882989,96.15384615384616,
+"Stuck, 7 readings",Edge + stuck fix,8,14.476317223283248,98.26589595375722,
+"Stuck, 7 readings",Edge + stuck fix,9,14.917051012523368,98.1981981981982,
+"Stuck, 7 readings",Edge + stuck fix,10,14.814194916024801,98.27586206896552,
+"Stuck, 7 readings",Edge + AQI check,1,15.425710773505072,84.0,
+"Stuck, 7 readings",Edge + AQI check,2,14.703375910130758,81.95876288659794,
+"Stuck, 7 readings",Edge + AQI check,3,15.162771282982867,82.77777777777777,
+"Stuck, 7 readings",Edge + AQI check,4,13.616922296097425,83.79888268156425,
+"Stuck, 7 readings",Edge + AQI check,5,12.61423032415466,86.30952380952381,
+"Stuck, 7 readings",Edge + AQI check,6,13.290897929337948,83.72093023255815,
+"Stuck, 7 readings",Edge + AQI check,7,12.04579118558773,82.05128205128206,
+"Stuck, 7 readings",Edge + AQI check,8,15.893043326705513,85.54913294797687,
+"Stuck, 7 readings",Edge + AQI check,9,16.863758707081683,84.23423423423424,
+"Stuck, 7 readings",Edge + AQI check,10,15.818525216496564,84.48275862068965,
+"Stuck, 7 readings",Edge + both,1,14.073451383824361,97.71428571428571,
+"Stuck, 7 readings",Edge + both,2,15.0082883460209,95.87628865979381,
+"Stuck, 7 readings",Edge + both,3,12.490719816973506,96.66666666666667,
+"Stuck, 7 readings",Edge + both,4,14.50941307240702,97.76536312849161,
+"Stuck, 7 readings",Edge + both,5,12.642457437139162,99.4047619047619,
+"Stuck, 7 readings",Edge + both,6,11.492515793521413,97.67441860465117,
+"Stuck, 7 readings",Edge + both,7,12.619644882882989,96.15384615384616,
+"Stuck, 7 readings",Edge + both,8,14.476317223283248,98.26589595375722,
+"Stuck, 7 readings",Edge + both,9,14.917051012523368,98.1981981981982,
+"Stuck, 7 readings",Edge + both,10,14.814194916024801,98.27586206896552,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,1,16.836392122075303,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,2,18.270902365629457,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,3,13.998474159814437,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,4,15.46290389554281,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,5,15.922534954869072,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,6,16.621952112190375,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,7,16.354877335396324,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,8,17.596310653896428,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,9,18.08322682643668,,
+"Drift on PM2.5 (+5% per reading, 14)",Repair OFF,10,16.014961042164444,,
+"Drift on PM2.5 (+5% per reading, 14)",Edge,1,14.072926055217195,,4.489795918367347
+"Drift on PM2.5 (+5% per reading, 14)",Edge,2,13.767933877016379,,7.5396825396825395
+"Drift on PM2.5 (+5% per reading, 14)",Edge,3,11.630624279662005,,3.125
+"Drift on PM2.5 (+5% per reading, 14)",Edge,4,13.572823254935788,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge,5,13.512095461219818,,3.225806451612903
+"Drift on PM2.5 (+5% per reading, 14)",Edge,6,13.645388239236775,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge,7,12.317104834689367,,4.819277108433735
+"Drift on PM2.5 (+5% per reading, 14)",Edge,8,13.06663992731203,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge,9,13.236521481687026,,6.551724137931035
+"Drift on PM2.5 (+5% per reading, 14)",Edge,10,12.961059472738343,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,1,14.072926055217195,,4.489795918367347
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,2,13.767933877016379,,7.5396825396825395
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,3,11.630624279662005,,3.125
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,4,13.572823254935788,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,5,13.512095461219818,,3.225806451612903
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,6,13.645388239236775,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,7,12.317104834689367,,4.819277108433735
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,8,13.06663992731203,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,9,13.236521481687026,,6.551724137931035
+"Drift on PM2.5 (+5% per reading, 14)",Edge + stuck fix,10,12.961059472738343,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,1,14.072926055217195,,4.489795918367347
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,2,13.812832262058011,,7.5396825396825395
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,3,11.630624279662005,,3.125
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,4,13.572823254935788,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,5,13.512095461219818,,3.225806451612903
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,6,13.645388239236775,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,7,12.317104834689367,,4.819277108433735
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,8,13.06663992731203,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,9,13.241978584050377,,6.551724137931035
+"Drift on PM2.5 (+5% per reading, 14)",Edge + AQI check,10,12.961059472738343,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,1,14.072926055217195,,4.489795918367347
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,2,13.812832262058011,,7.5396825396825395
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,3,11.630624279662005,,3.125
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,4,13.572823254935788,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,5,13.512095461219818,,3.225806451612903
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,6,13.645388239236775,,3.629032258064516
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,7,12.317104834689367,,4.819277108433735
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,8,13.06663992731203,,5.46218487394958
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,9,13.241978584050377,,6.551724137931035
+"Drift on PM2.5 (+5% per reading, 14)",Edge + both,10,12.961059472738343,,5.46218487394958
+"Default five kinds, 20%",Repair OFF,1,22.06870863062543,,
+"Default five kinds, 20%",Repair OFF,2,22.690234086057565,,
+"Default five kinds, 20%",Repair OFF,3,21.374338078739175,,
+"Default five kinds, 20%",Repair OFF,4,24.059194885555648,,
+"Default five kinds, 20%",Repair OFF,5,18.089531933857078,,
+"Default five kinds, 20%",Repair OFF,6,19.94420357327085,,
+"Default five kinds, 20%",Repair OFF,7,21.351618088858483,,
+"Default five kinds, 20%",Repair OFF,8,24.79208098826594,,
+"Default five kinds, 20%",Repair OFF,9,21.503094141735257,,
+"Default five kinds, 20%",Repair OFF,10,24.17839438656379,,
+"Default five kinds, 20%",Edge,1,12.598366593944291,66.66666666666667,
+"Default five kinds, 20%",Edge,2,11.24915958346065,61.904761904761905,
+"Default five kinds, 20%",Edge,3,12.482541810959182,63.333333333333336,
+"Default five kinds, 20%",Edge,4,11.689360771098979,55.55555555555556,
+"Default five kinds, 20%",Edge,5,13.885121874737333,60.78431372549019,
+"Default five kinds, 20%",Edge,6,11.236335489136966,61.111111111111114,
+"Default five kinds, 20%",Edge,7,10.671576430697082,68.51851851851852,
+"Default five kinds, 20%",Edge,8,10.81894469042447,57.142857142857146,
+"Default five kinds, 20%",Edge,9,12.314928479952053,58.333333333333336,
+"Default five kinds, 20%",Edge,10,11.340399278597072,62.745098039215684,
+"Default five kinds, 20%",Edge + stuck fix,1,13.671731935632828,100.0,
+"Default five kinds, 20%",Edge + stuck fix,2,11.265667388485022,92.85714285714286,
+"Default five kinds, 20%",Edge + stuck fix,3,12.791088855711745,96.66666666666667,
+"Default five kinds, 20%",Edge + stuck fix,4,10.845216397252841,88.88888888888889,
+"Default five kinds, 20%",Edge + stuck fix,5,13.359837337269651,92.15686274509804,
+"Default five kinds, 20%",Edge + stuck fix,6,12.050092473336464,88.88888888888889,
+"Default five kinds, 20%",Edge + stuck fix,7,10.49552489633124,98.14814814814815,
+"Default five kinds, 20%",Edge + stuck fix,8,10.557908170243488,85.71428571428571,
+"Default five kinds, 20%",Edge + stuck fix,9,12.623274788967443,89.58333333333333,
+"Default five kinds, 20%",Edge + stuck fix,10,11.172739853563739,92.15686274509804,
+"Default five kinds, 20%",Edge + AQI check,1,12.404583787461377,66.66666666666667,
+"Default five kinds, 20%",Edge + AQI check,2,11.24915958346065,61.904761904761905,
+"Default five kinds, 20%",Edge + AQI check,3,12.482541810959182,63.333333333333336,
+"Default five kinds, 20%",Edge + AQI check,4,11.599143701196114,55.55555555555556,
+"Default five kinds, 20%",Edge + AQI check,5,13.68264967239009,60.78431372549019,
+"Default five kinds, 20%",Edge + AQI check,6,11.236335489136966,61.111111111111114,
+"Default five kinds, 20%",Edge + AQI check,7,10.671576430697082,68.51851851851852,
+"Default five kinds, 20%",Edge + AQI check,8,10.81894469042447,57.142857142857146,
+"Default five kinds, 20%",Edge + AQI check,9,12.314928479952053,58.333333333333336,
+"Default five kinds, 20%",Edge + AQI check,10,11.205523019237582,62.745098039215684,
+"Default five kinds, 20%",Edge + both,1,13.476765960930235,100.0,
+"Default five kinds, 20%",Edge + both,2,11.265667388485022,92.85714285714286,
+"Default five kinds, 20%",Edge + both,3,12.791088855711745,96.66666666666667,
+"Default five kinds, 20%",Edge + both,4,10.747915987173126,88.88888888888889,
+"Default five kinds, 20%",Edge + both,5,13.149279305701572,92.15686274509804,
+"Default five kinds, 20%",Edge + both,6,12.050092473336464,88.88888888888889,
+"Default five kinds, 20%",Edge + both,7,10.49552489633124,98.14814814814815,
+"Default five kinds, 20%",Edge + both,8,10.557908170243488,85.71428571428571,
+"Default five kinds, 20%",Edge + both,9,12.623274788967443,89.58333333333333,
+"Default five kinds, 20%",Edge + both,10,11.035814703594376,92.15686274509804,

@@ -1,0 +1,49 @@
+Setting,Fault rate,Tested,Compared with,Tested RMSE,Reference RMSE,n seeds,mean diff,CI low,CI high,p (paired t),p (Wilcoxon),a better in seeds,p Holm (paired t),p Holm (Wilcoxon)
+Delhi,10%,Edge (recalibrated),Hampel (cal.) + cross-check,41.8728,47.7819,20,-5.9091,-7.6825,-4.1358,0.0,0.0,20,0.0,0.0001
+Delhi,20%,Edge (recalibrated),Hampel (cal.) + cross-check,44.1414,53.6207,20,-9.4793,-11.0557,-7.903,0.0,0.0,20,0.0,0.0001
+Delhi,10%,Edge (recalibrated),Hampel (calibrated),41.8728,48.9471,20,-7.0744,-9.0951,-5.0536,0.0,0.0,20,0.0,0.0001
+Delhi,20%,Edge (recalibrated),Hampel (calibrated),44.1414,55.1747,20,-11.0333,-12.5545,-9.5121,0.0,0.0,20,0.0,0.0001
+Delhi,10%,Edge (recalibrated),Repair OFF (naive),41.8728,43.4885,20,-1.6158,-3.3281,0.0966,0.063,0.0897,13,0.2765,0.252
+Delhi,20%,Edge (recalibrated),Repair OFF (naive),44.1414,53.2235,20,-9.0821,-12.3627,-5.8015,0.0,0.0,20,0.0005,0.0001
+Delhi,10%,Edge (Bengaluru settings),Edge (recalibrated),41.2987,41.8728,20,-0.5741,-1.3522,0.2041,0.139,0.1536,13,0.3801,0.252
+Delhi,20%,Edge (Bengaluru settings),Edge (recalibrated),44.4752,44.1414,20,0.3338,-0.1631,0.8308,0.1759,0.0049,3,0.3801,0.0664
+Hyderabad,10%,Edge (recalibrated),Hampel (cal.) + cross-check,13.4633,16.0276,20,-2.5643,-3.0724,-2.0563,0.0,0.0,20,0.0,0.0001
+Hyderabad,20%,Edge (recalibrated),Hampel (cal.) + cross-check,14.5077,18.8023,20,-4.2947,-4.7828,-3.8065,0.0,0.0,20,0.0,0.0001
+Hyderabad,10%,Edge (recalibrated),Hampel (calibrated),13.4633,16.8792,20,-3.4159,-4.4446,-2.3872,0.0,0.0,20,0.0,0.0001
+Hyderabad,20%,Edge (recalibrated),Hampel (calibrated),14.5077,20.9172,20,-6.4095,-7.4718,-5.3473,0.0,0.0,20,0.0,0.0001
+Hyderabad,10%,Edge (recalibrated),Repair OFF (naive),13.4633,18.9479,20,-5.4846,-6.8713,-4.0978,0.0,0.0,20,0.0,0.0001
+Hyderabad,20%,Edge (recalibrated),Repair OFF (naive),14.5077,24.9712,20,-10.4635,-12.4024,-8.5246,0.0,0.0,20,0.0,0.0001
+Hyderabad,10%,Edge (Bengaluru settings),Edge (recalibrated),12.9346,13.4633,20,-0.5287,-0.6972,-0.3601,0.0,0.0,18,0.0001,0.0007
+Hyderabad,20%,Edge (Bengaluru settings),Edge (recalibrated),14.217,14.5077,20,-0.2907,-0.4927,-0.0888,0.0072,0.0049,16,0.1001,0.0664
+Sensitivity,10%,"Edge (tol 30, window rule)","Edge (tol 50, adopted)",10.524,10.7679,20,-0.2439,-0.2936,-0.1942,0.0,0.0,20,0.0,0.0001
+Sensitivity,20%,"Edge (tol 30, window rule)","Edge (tol 50, adopted)",11.4671,11.6851,20,-0.218,-0.3727,-0.0634,0.0082,0.0005,16,0.1011,0.0159
+Fold 2018-07,10%,Edge (recalibrated),Hampel (cal.) + cross-check,16.9329,18.2648,10,-1.3319,-2.5539,-0.1099,0.0358,0.0098,9,0.2428,0.0664
+Fold 2018-07,20%,Edge (recalibrated),Hampel (cal.) + cross-check,20.6753,23.1532,10,-2.4778,-4.6616,-0.294,0.0304,0.0273,8,0.2428,0.1094
+Fold 2018-07,10%,Edge (recalibrated),Hampel (calibrated),16.9329,19.666,10,-2.7331,-5.1713,-0.295,0.0319,0.002,10,0.2428,0.0664
+Fold 2018-07,20%,Edge (recalibrated),Hampel (calibrated),20.6753,23.8718,10,-3.1965,-5.6027,-0.7903,0.0148,0.0098,9,0.1335,0.0664
+Fold 2018-07,10%,Edge (recalibrated),Repair OFF (naive),16.9329,24.0122,10,-7.0793,-9.3651,-4.7936,0.0001,0.002,10,0.0019,0.0664
+Fold 2018-07,20%,Edge (recalibrated),Repair OFF (naive),20.6753,30.5068,10,-9.8314,-13.2938,-6.3691,0.0001,0.002,10,0.0033,0.0664
+Fold 2019-01,10%,Edge (recalibrated),Hampel (cal.) + cross-check,12.9641,13.5201,10,-0.556,-0.9626,-0.1493,0.0129,0.0059,9,0.1287,0.0664
+Fold 2019-01,20%,Edge (recalibrated),Hampel (cal.) + cross-check,13.9484,15.4731,10,-1.5248,-2.4683,-0.5813,0.0053,0.002,10,0.0843,0.0664
+Fold 2019-01,10%,Edge (recalibrated),Hampel (calibrated),12.9641,15.7577,10,-2.7936,-4.5837,-1.0036,0.0064,0.002,10,0.0961,0.0664
+Fold 2019-01,20%,Edge (recalibrated),Hampel (calibrated),13.9484,20.9174,10,-6.9691,-10.727,-3.2111,0.0023,0.002,10,0.0418,0.0664
+Fold 2019-01,10%,Edge (recalibrated),Repair OFF (naive),12.9641,22.0227,10,-9.0586,-13.1421,-4.975,0.0007,0.002,10,0.0166,0.0664
+Fold 2019-01,20%,Edge (recalibrated),Repair OFF (naive),13.9484,32.532,10,-18.5837,-22.5614,-14.6059,0.0,0.002,10,0.0001,0.0664
+Fold 2019-07,10%,Edge (recalibrated),Hampel (cal.) + cross-check,11.4037,11.6552,10,-0.2515,-0.5896,0.0866,0.1267,0.084,8,0.3801,0.252
+Fold 2019-07,20%,Edge (recalibrated),Hampel (cal.) + cross-check,13.5926,15.9136,10,-2.321,-4.707,0.065,0.0553,0.0059,9,0.2765,0.0664
+Fold 2019-07,10%,Edge (recalibrated),Hampel (calibrated),11.4037,13.2631,10,-1.8594,-3.0938,-0.625,0.0078,0.002,10,0.1011,0.0664
+Fold 2019-07,20%,Edge (recalibrated),Hampel (calibrated),13.5926,19.9568,10,-6.3642,-10.7958,-1.9325,0.01,0.002,10,0.1102,0.0664
+Fold 2019-07,10%,Edge (recalibrated),Repair OFF (naive),11.4037,16.088,10,-4.6843,-6.6957,-2.673,0.0005,0.002,10,0.0124,0.0664
+Fold 2019-07,20%,Edge (recalibrated),Repair OFF (naive),13.5926,25.9568,10,-12.3641,-16.5177,-8.2105,0.0001,0.002,10,0.0024,0.0664
+Fold 2020-01,10%,Edge (recalibrated),Hampel (cal.) + cross-check,9.6029,10.1938,10,-0.5909,-0.8945,-0.2872,0.0017,0.002,10,0.036,0.0664
+Fold 2020-01,20%,Edge (recalibrated),Hampel (cal.) + cross-check,10.154,11.2862,10,-1.1321,-1.5394,-0.7249,0.0001,0.002,10,0.0037,0.0664
+Fold 2020-01,10%,Edge (recalibrated),Hampel (calibrated),9.6029,13.5208,10,-3.9178,-6.1249,-1.7108,0.003,0.002,10,0.0516,0.0664
+Fold 2020-01,20%,Edge (recalibrated),Hampel (calibrated),10.154,15.5249,10,-5.3709,-7.5665,-3.1753,0.0004,0.002,10,0.0091,0.0664
+Fold 2020-01,10%,Edge (recalibrated),Repair OFF (naive),9.6029,17.8185,10,-8.2156,-10.7844,-5.6468,0.0,0.002,10,0.0015,0.0664
+Fold 2020-01,20%,Edge (recalibrated),Repair OFF (naive),10.154,25.2675,10,-15.1135,-18.9831,-11.2438,0.0,0.002,10,0.0003,0.0664
+All 4 folds (per-seed mean; added after seeing per-fold results),10%,Edge (recalibrated),Hampel (cal.) + cross-check,12.7259,13.4085,10,-0.6826,-0.9916,-0.3735,0.0007,0.002,10,0.0166,0.0664
+All 4 folds (per-seed mean; added after seeing per-fold results),20%,Edge (recalibrated),Hampel (cal.) + cross-check,14.5926,16.4565,10,-1.8639,-2.8398,-0.8881,0.0019,0.0039,9,0.0386,0.0664
+All 4 folds (per-seed mean; added after seeing per-fold results),10%,Edge (recalibrated),Hampel (calibrated),12.7259,15.5519,10,-2.826,-4.3065,-1.3456,0.0019,0.002,10,0.0386,0.0664
+All 4 folds (per-seed mean; added after seeing per-fold results),20%,Edge (recalibrated),Hampel (calibrated),14.5926,20.0677,10,-5.4752,-7.0306,-3.9197,0.0,0.002,10,0.0007,0.0664
+All 4 folds (per-seed mean; added after seeing per-fold results),10%,Edge (recalibrated),Repair OFF (naive),12.7259,19.9854,10,-7.2595,-9.674,-4.8449,0.0001,0.002,10,0.0023,0.0664
+All 4 folds (per-seed mean; added after seeing per-fold results),20%,Edge (recalibrated),Repair OFF (naive),14.5926,28.5658,10,-13.9732,-16.9729,-10.9734,0.0,0.002,10,0.0001,0.0664

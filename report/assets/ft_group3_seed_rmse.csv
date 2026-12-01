@@ -1,0 +1,151 @@
+Fault,Setup,Seed,RMSE
+Delay,Clean + OFF,1,10.141608335880655
+Delay,Clean + OFF,2,10.039052547917576
+Delay,Clean + OFF,3,10.04459501560075
+Delay,Clean + OFF,4,10.044726789927603
+Delay,Clean + OFF,5,10.06818429385668
+Delay,Clean + OFF,6,10.096525651772877
+Delay,Clean + OFF,7,10.147728877515949
+Delay,Clean + OFF,8,10.016658142147927
+Delay,Clean + OFF,9,9.982768479795423
+Delay,Clean + OFF,10,10.135197330967753
+Delay,Clean + Edge,1,10.108834575326757
+Delay,Clean + Edge,2,10.070705330827089
+Delay,Clean + Edge,3,10.053942490436153
+Delay,Clean + Edge,4,10.083295910635886
+Delay,Clean + Edge,5,10.079306527475635
+Delay,Clean + Edge,6,10.058488772377284
+Delay,Clean + Edge,7,10.130034396920527
+Delay,Clean + Edge,8,10.063807025444524
+Delay,Clean + Edge,9,9.970246922256894
+Delay,Clean + Edge,10,10.103941118305992
+Delay,Clean + Hampel + cross-check,1,10.130949106598983
+Delay,Clean + Hampel + cross-check,2,9.936729078928837
+Delay,Clean + Hampel + cross-check,3,10.060927035094046
+Delay,Clean + Hampel + cross-check,4,10.082760521091721
+Delay,Clean + Hampel + cross-check,5,10.085999422547125
+Delay,Clean + Hampel + cross-check,6,10.081786520819193
+Delay,Clean + Hampel + cross-check,7,9.997048763387928
+Delay,Clean + Hampel + cross-check,8,9.928882363465243
+Delay,Clean + Hampel + cross-check,9,9.742519004785338
+Delay,Clean + Hampel + cross-check,10,10.112164935156589
+Delay,Augmented + OFF,1,10.625181242403125
+Delay,Augmented + OFF,2,10.559842857356818
+Delay,Augmented + OFF,3,10.645754009412752
+Delay,Augmented + OFF,4,10.612530702792135
+Delay,Augmented + OFF,5,10.571835934450442
+Delay,Augmented + OFF,6,10.560688871418508
+Delay,Augmented + OFF,7,10.551517279295043
+Delay,Augmented + OFF,8,10.580498926971304
+Delay,Augmented + OFF,9,10.475361271363678
+Delay,Augmented + OFF,10,10.628887887764801
+Delay,Augmented + Edge,1,10.580739155880748
+Delay,Augmented + Edge,2,10.567240041503888
+Delay,Augmented + Edge,3,10.54577640279064
+Delay,Augmented + Edge,4,10.535000109479505
+Delay,Augmented + Edge,5,10.562890503929546
+Delay,Augmented + Edge,6,10.52078360168653
+Delay,Augmented + Edge,7,10.577519635217723
+Delay,Augmented + Edge,8,10.577353652345327
+Delay,Augmented + Edge,9,10.585985421496652
+Delay,Augmented + Edge,10,10.62356030439641
+Spike x3-8 on PM10,Clean + OFF,1,15.107923137254737
+Spike x3-8 on PM10,Clean + OFF,2,12.70850957620047
+Spike x3-8 on PM10,Clean + OFF,3,13.476153102106752
+Spike x3-8 on PM10,Clean + OFF,4,17.444746545733697
+Spike x3-8 on PM10,Clean + OFF,5,12.37146513407329
+Spike x3-8 on PM10,Clean + OFF,6,11.297539784154937
+Spike x3-8 on PM10,Clean + OFF,7,14.05427080748676
+Spike x3-8 on PM10,Clean + OFF,8,12.641330915659237
+Spike x3-8 on PM10,Clean + OFF,9,12.97612793063937
+Spike x3-8 on PM10,Clean + OFF,10,13.658698024818
+Spike x3-8 on PM10,Clean + Edge,1,10.480438725801834
+Spike x3-8 on PM10,Clean + Edge,2,10.217877574729968
+Spike x3-8 on PM10,Clean + Edge,3,11.800890412430094
+Spike x3-8 on PM10,Clean + Edge,4,10.28079795279212
+Spike x3-8 on PM10,Clean + Edge,5,10.49905458277885
+Spike x3-8 on PM10,Clean + Edge,6,10.593680113827993
+Spike x3-8 on PM10,Clean + Edge,7,10.33554059430655
+Spike x3-8 on PM10,Clean + Edge,8,10.228865206681474
+Spike x3-8 on PM10,Clean + Edge,9,10.251744091626533
+Spike x3-8 on PM10,Clean + Edge,10,11.70820885057907
+Spike x3-8 on PM10,Clean + Hampel + cross-check,1,10.286984585889307
+Spike x3-8 on PM10,Clean + Hampel + cross-check,2,11.274233870935914
+Spike x3-8 on PM10,Clean + Hampel + cross-check,3,11.445711915794126
+Spike x3-8 on PM10,Clean + Hampel + cross-check,4,10.173161993090243
+Spike x3-8 on PM10,Clean + Hampel + cross-check,5,10.357053955922277
+Spike x3-8 on PM10,Clean + Hampel + cross-check,6,10.558333588549013
+Spike x3-8 on PM10,Clean + Hampel + cross-check,7,10.290602766565808
+Spike x3-8 on PM10,Clean + Hampel + cross-check,8,10.885996678796714
+Spike x3-8 on PM10,Clean + Hampel + cross-check,9,11.011106247127769
+Spike x3-8 on PM10,Clean + Hampel + cross-check,10,12.02640039336153
+Spike x3-8 on PM10,Augmented + OFF,1,15.268836535232502
+Spike x3-8 on PM10,Augmented + OFF,2,13.27424321215193
+Spike x3-8 on PM10,Augmented + OFF,3,13.337469006103747
+Spike x3-8 on PM10,Augmented + OFF,4,15.541469870098902
+Spike x3-8 on PM10,Augmented + OFF,5,12.92285152196886
+Spike x3-8 on PM10,Augmented + OFF,6,13.014928654924239
+Spike x3-8 on PM10,Augmented + OFF,7,14.721863141738881
+Spike x3-8 on PM10,Augmented + OFF,8,13.672466067487004
+Spike x3-8 on PM10,Augmented + OFF,9,14.00487787528851
+Spike x3-8 on PM10,Augmented + OFF,10,14.493634140924511
+Spike x3-8 on PM10,Augmented + Edge,1,11.011157739451937
+Spike x3-8 on PM10,Augmented + Edge,2,10.619294366524208
+Spike x3-8 on PM10,Augmented + Edge,3,11.529818100210434
+Spike x3-8 on PM10,Augmented + Edge,4,10.670826752344619
+Spike x3-8 on PM10,Augmented + Edge,5,10.883625590079687
+Spike x3-8 on PM10,Augmented + Edge,6,11.509988013236066
+Spike x3-8 on PM10,Augmented + Edge,7,11.395453344215818
+Spike x3-8 on PM10,Augmented + Edge,8,10.681764222624027
+Spike x3-8 on PM10,Augmented + Edge,9,10.77550339908724
+Spike x3-8 on PM10,Augmented + Edge,10,12.360598065573258
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,1,16.836392122075303
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,2,18.270902365629457
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,3,13.998474159814437
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,4,15.46290389554281
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,5,15.922534954869072
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,6,16.621952112190375
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,7,16.354877335396324
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,8,17.596310653896428
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,9,18.08322682643668
+"Drift on PM2.5 (+5% per reading, 14)",Clean + OFF,10,16.014961042164444
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,1,14.072926055217195
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,2,13.767933877016379
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,3,11.630624279662005
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,4,13.572823254935788
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,5,13.512095461219818
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,6,13.645388239236775
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,7,12.317104834689367
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,8,13.06663992731203
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,9,13.236521481687026
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Edge,10,12.961059472738343
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,1,14.053470156562632
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,2,13.88493187252779
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,3,11.7003229408508
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,4,13.724638971581342
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,5,13.513342365336305
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,6,13.722951248186366
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,7,12.326559521553612
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,8,13.135853989650101
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,9,13.293392028877223
+"Drift on PM2.5 (+5% per reading, 14)",Clean + Hampel + cross-check,10,13.029686945405167
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,1,13.799753372511576
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,2,14.02252752687244
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,3,13.024456027047684
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,4,13.165392447313167
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,5,12.60097982622968
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,6,13.390896603490988
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,7,13.36847798660357
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,8,13.065310896242055
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,9,14.491899474329266
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + OFF,10,12.445586041152529
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,1,12.886949025062664
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,2,12.19286538397847
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,3,11.921978480323087
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,4,13.06447799280319
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,5,12.749332298784823
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,6,13.019863900403776
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,7,12.103126167644671
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,8,12.282025667160042
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,9,12.388407193542577
+"Drift on PM2.5 (+5% per reading, 14)",Augmented + Edge,10,12.087125255623738

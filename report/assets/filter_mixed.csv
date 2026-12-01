@@ -1,0 +1,17 @@
+Fault rate,Method,RMSE,RMSE std
+10%,No spike filter,16.477,2.782
+10%,Rolling median,15.075,0.549
+10%,Hampel (t=3),13.12,0.499
+10%,Hampel (calibrated),11.847,0.819
+10%,"Edge, ratio rule only",11.185,1.072
+10%,Edge (ours),11.185,1.072
+10%,Cross-check only,16.477,2.782
+10%,Hampel (cal.) + cross-check,11.847,0.819
+20%,No spike filter,22.719,3.652
+20%,Rolling median,15.222,0.5
+20%,Hampel (t=3),13.765,0.802
+20%,Hampel (calibrated),13.256,1.32
+20%,"Edge, ratio rule only",11.792,1.24
+20%,Edge (ours),11.792,1.24
+20%,Cross-check only,22.719,3.652
+20%,Hampel (cal.) + cross-check,13.256,1.32

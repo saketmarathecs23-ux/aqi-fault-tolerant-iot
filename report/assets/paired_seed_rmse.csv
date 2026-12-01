@@ -1,0 +1,321 @@
+Scenario,Fault rate,Method,Seed,RMSE
+A: spikes on AQI,10%,Edge (ours),1,10.706069851762734
+A: spikes on AQI,10%,Edge (ours),2,13.072538497956266
+A: spikes on AQI,10%,Edge (ours),3,10.552565093373047
+A: spikes on AQI,10%,Edge (ours),4,10.572125606419233
+A: spikes on AQI,10%,Edge (ours),5,11.020714592288844
+A: spikes on AQI,10%,Edge (ours),6,11.008156341884936
+A: spikes on AQI,10%,Edge (ours),7,10.919040294829017
+A: spikes on AQI,10%,Edge (ours),8,10.899337747847154
+A: spikes on AQI,10%,Edge (ours),9,10.316106218250876
+A: spikes on AQI,10%,Edge (ours),10,11.002869938465738
+A: spikes on AQI,10%,Edge (ours),11,10.677538094668277
+A: spikes on AQI,10%,Edge (ours),12,10.950622290701837
+A: spikes on AQI,10%,Edge (ours),13,11.60282193833329
+A: spikes on AQI,10%,Edge (ours),14,12.768446530724873
+A: spikes on AQI,10%,Edge (ours),15,10.2903876351087
+A: spikes on AQI,10%,Edge (ours),16,11.270118541751774
+A: spikes on AQI,10%,Edge (ours),17,10.678294316683527
+A: spikes on AQI,10%,Edge (ours),18,10.21730310457086
+A: spikes on AQI,10%,Edge (ours),19,10.593471699277416
+A: spikes on AQI,10%,Edge (ours),20,10.545358190412013
+A: spikes on AQI,10%,Hampel (calibrated),1,11.649701739677347
+A: spikes on AQI,10%,Hampel (calibrated),2,13.294355241859536
+A: spikes on AQI,10%,Hampel (calibrated),3,11.411301560481144
+A: spikes on AQI,10%,Hampel (calibrated),4,11.324703004038376
+A: spikes on AQI,10%,Hampel (calibrated),5,11.556494285123616
+A: spikes on AQI,10%,Hampel (calibrated),6,11.159107144250289
+A: spikes on AQI,10%,Hampel (calibrated),7,12.231532557930374
+A: spikes on AQI,10%,Hampel (calibrated),8,11.475234579991618
+A: spikes on AQI,10%,Hampel (calibrated),9,12.890560095997717
+A: spikes on AQI,10%,Hampel (calibrated),10,10.836354152651886
+A: spikes on AQI,10%,Hampel (calibrated),11,10.986909253181983
+A: spikes on AQI,10%,Hampel (calibrated),12,12.367823637716777
+A: spikes on AQI,10%,Hampel (calibrated),13,12.489808007025932
+A: spikes on AQI,10%,Hampel (calibrated),14,17.97911091001758
+A: spikes on AQI,10%,Hampel (calibrated),15,10.926108630842345
+A: spikes on AQI,10%,Hampel (calibrated),16,12.276581940919861
+A: spikes on AQI,10%,Hampel (calibrated),17,10.642925896266329
+A: spikes on AQI,10%,Hampel (calibrated),18,10.610619148556351
+A: spikes on AQI,10%,Hampel (calibrated),19,11.783585290320783
+A: spikes on AQI,10%,Hampel (calibrated),20,10.91627388517527
+A: spikes on AQI,10%,Hampel (t=3),1,12.467172330172726
+A: spikes on AQI,10%,Hampel (t=3),2,13.832309314971143
+A: spikes on AQI,10%,Hampel (t=3),3,13.09404041973736
+A: spikes on AQI,10%,Hampel (t=3),4,12.930085316685195
+A: spikes on AQI,10%,Hampel (t=3),5,13.277573164068126
+A: spikes on AQI,10%,Hampel (t=3),6,12.548865064279568
+A: spikes on AQI,10%,Hampel (t=3),7,13.53037466788583
+A: spikes on AQI,10%,Hampel (t=3),8,12.848206039809469
+A: spikes on AQI,10%,Hampel (t=3),9,13.999993569645834
+A: spikes on AQI,10%,Hampel (t=3),10,12.773878666424645
+A: spikes on AQI,10%,Hampel (t=3),11,12.287055365347802
+A: spikes on AQI,10%,Hampel (t=3),12,13.915487642252993
+A: spikes on AQI,10%,Hampel (t=3),13,14.007235165087891
+A: spikes on AQI,10%,Hampel (t=3),14,17.860523660406493
+A: spikes on AQI,10%,Hampel (t=3),15,12.669230201171432
+A: spikes on AQI,10%,Hampel (t=3),16,13.86325462744361
+A: spikes on AQI,10%,Hampel (t=3),17,12.758318485836405
+A: spikes on AQI,10%,Hampel (t=3),18,12.761069428347776
+A: spikes on AQI,10%,Hampel (t=3),19,13.379216980357308
+A: spikes on AQI,10%,Hampel (t=3),20,12.564533201677643
+A: spikes on AQI,20%,Edge (ours),1,11.41393340114553
+A: spikes on AQI,20%,Edge (ours),2,11.733460654902697
+A: spikes on AQI,20%,Edge (ours),3,11.338158581751168
+A: spikes on AQI,20%,Edge (ours),4,13.881514475720971
+A: spikes on AQI,20%,Edge (ours),5,10.593662279225455
+A: spikes on AQI,20%,Edge (ours),6,12.756972082774903
+A: spikes on AQI,20%,Edge (ours),7,12.470936971720226
+A: spikes on AQI,20%,Edge (ours),8,10.942105148794806
+A: spikes on AQI,20%,Edge (ours),9,11.594964757629636
+A: spikes on AQI,20%,Edge (ours),10,12.013396520036743
+A: spikes on AQI,20%,Edge (ours),11,11.924985327552573
+A: spikes on AQI,20%,Edge (ours),12,11.851128772380761
+A: spikes on AQI,20%,Edge (ours),13,13.55301593824946
+A: spikes on AQI,20%,Edge (ours),14,12.911943853553064
+A: spikes on AQI,20%,Edge (ours),15,10.882097256996152
+A: spikes on AQI,20%,Edge (ours),16,12.026914009774233
+A: spikes on AQI,20%,Edge (ours),17,11.220865808340195
+A: spikes on AQI,20%,Edge (ours),18,10.891151256216467
+A: spikes on AQI,20%,Edge (ours),19,11.438879557180885
+A: spikes on AQI,20%,Edge (ours),20,12.323999815254139
+A: spikes on AQI,20%,Hampel (calibrated),1,13.032076425501032
+A: spikes on AQI,20%,Hampel (calibrated),2,13.160708993893342
+A: spikes on AQI,20%,Hampel (calibrated),3,14.779950078204408
+A: spikes on AQI,20%,Hampel (calibrated),4,14.044055546636358
+A: spikes on AQI,20%,Hampel (calibrated),5,11.265408052021623
+A: spikes on AQI,20%,Hampel (calibrated),6,16.24194270224908
+A: spikes on AQI,20%,Hampel (calibrated),7,14.699394038522493
+A: spikes on AQI,20%,Hampel (calibrated),8,12.494553012714427
+A: spikes on AQI,20%,Hampel (calibrated),9,15.010603573421157
+A: spikes on AQI,20%,Hampel (calibrated),10,14.23051873497007
+A: spikes on AQI,20%,Hampel (calibrated),11,14.94429115806292
+A: spikes on AQI,20%,Hampel (calibrated),12,12.284726109017086
+A: spikes on AQI,20%,Hampel (calibrated),13,16.519023323009588
+A: spikes on AQI,20%,Hampel (calibrated),14,12.735494758572825
+A: spikes on AQI,20%,Hampel (calibrated),15,11.887017921868082
+A: spikes on AQI,20%,Hampel (calibrated),16,14.790382205947385
+A: spikes on AQI,20%,Hampel (calibrated),17,15.370612588934192
+A: spikes on AQI,20%,Hampel (calibrated),18,12.41493920741019
+A: spikes on AQI,20%,Hampel (calibrated),19,12.760400430223608
+A: spikes on AQI,20%,Hampel (calibrated),20,13.914729784926877
+A: spikes on AQI,20%,Hampel (t=3),1,13.65506386207354
+A: spikes on AQI,20%,Hampel (t=3),2,13.428459055063474
+A: spikes on AQI,20%,Hampel (t=3),3,15.142190093343254
+A: spikes on AQI,20%,Hampel (t=3),4,13.540058630530538
+A: spikes on AQI,20%,Hampel (t=3),5,13.057792121938174
+A: spikes on AQI,20%,Hampel (t=3),6,15.269065762656833
+A: spikes on AQI,20%,Hampel (t=3),7,14.455454210139727
+A: spikes on AQI,20%,Hampel (t=3),8,13.849667618471738
+A: spikes on AQI,20%,Hampel (t=3),9,15.814897883793401
+A: spikes on AQI,20%,Hampel (t=3),10,15.460404828346478
+A: spikes on AQI,20%,Hampel (t=3),11,14.464505001042623
+A: spikes on AQI,20%,Hampel (t=3),12,13.806702352945939
+A: spikes on AQI,20%,Hampel (t=3),13,15.6745878212661
+A: spikes on AQI,20%,Hampel (t=3),14,12.468455552026796
+A: spikes on AQI,20%,Hampel (t=3),15,13.485796270886285
+A: spikes on AQI,20%,Hampel (t=3),16,14.321458883041679
+A: spikes on AQI,20%,Hampel (t=3),17,15.336743034547155
+A: spikes on AQI,20%,Hampel (t=3),18,13.0958189178713
+A: spikes on AQI,20%,Hampel (t=3),19,14.183751499814102
+A: spikes on AQI,20%,Hampel (t=3),20,14.891526415299277
+B: spikes on AQI or PM2.5,10%,Edge (ours),1,11.450733029275057
+B: spikes on AQI or PM2.5,10%,Edge (ours),2,10.440250672385428
+B: spikes on AQI or PM2.5,10%,Edge (ours),3,10.340314456285304
+B: spikes on AQI or PM2.5,10%,Edge (ours),4,11.096934143336442
+B: spikes on AQI or PM2.5,10%,Edge (ours),5,10.667567857296476
+B: spikes on AQI or PM2.5,10%,Edge (ours),6,10.65797981458867
+B: spikes on AQI or PM2.5,10%,Edge (ours),7,11.32582056778518
+B: spikes on AQI or PM2.5,10%,Edge (ours),8,11.209128357778187
+B: spikes on AQI or PM2.5,10%,Edge (ours),9,11.458655659639334
+B: spikes on AQI or PM2.5,10%,Edge (ours),10,10.856779846754643
+B: spikes on AQI or PM2.5,10%,Edge (ours),11,10.648411707047817
+B: spikes on AQI or PM2.5,10%,Edge (ours),12,10.357926955258653
+B: spikes on AQI or PM2.5,10%,Edge (ours),13,10.558078099474992
+B: spikes on AQI or PM2.5,10%,Edge (ours),14,10.596315859204553
+B: spikes on AQI or PM2.5,10%,Edge (ours),15,10.905690963278468
+B: spikes on AQI or PM2.5,10%,Edge (ours),16,10.211892750788953
+B: spikes on AQI or PM2.5,10%,Edge (ours),17,10.30963667118151
+B: spikes on AQI or PM2.5,10%,Edge (ours),18,10.895455546171693
+B: spikes on AQI or PM2.5,10%,Edge (ours),19,10.780679466092266
+B: spikes on AQI or PM2.5,10%,Edge (ours),20,10.589835025171503
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",1,12.980761784127283
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",2,10.943817994956476
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",3,10.340314456285304
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",4,11.23512985929011
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",5,11.563874179310009
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",6,10.791205436630381
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",7,11.459546676784665
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",8,14.55080575534138
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",9,12.50418038077716
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",10,11.171248289320484
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",11,10.648411707047817
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",12,11.384116787214442
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",13,10.558078099474992
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",14,10.800160373335924
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",15,10.945737011648852
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",16,11.177957725038288
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",17,10.887462423812318
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",18,12.190327455766026
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",19,10.780679466092266
+B: spikes on AQI or PM2.5,10%,"Edge, ratio rule only",20,10.589835025171503
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,1,13.74083029993715
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,2,10.808615398510472
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,3,10.704719674830734
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,4,14.598756817737645
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,5,11.568437583774042
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,6,10.872516126463069
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,7,12.018527924264857
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,8,11.42435374719932
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,9,13.556005591379646
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,10,11.096908395366796
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,11,11.020190419534183
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,12,11.292020241509636
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,13,10.847103230989399
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,14,14.197370344126382
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,15,10.699119850998722
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,16,10.824460083406324
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,17,10.444355364384922
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,18,13.074605814592749
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,19,12.12339452568613
+B: spikes on AQI or PM2.5,10%,Hampel (cal.) + cross-check,20,10.857760328521758
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),1,15.898481941835291
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),2,12.678301382092243
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),3,11.876152150433631
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),4,15.28634024643164
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),5,13.912861422711757
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),6,10.872516126463069
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),7,13.71086935259723
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),8,21.541732645879105
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),9,14.421727931619907
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),10,12.28651250969423
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),11,11.020190419534183
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),12,12.887030006716635
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),13,10.847103230989399
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),14,14.197370344126382
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),15,11.168213331926975
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),16,12.300808288021294
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),17,11.742381280734527
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),18,14.833651277566117
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),19,12.547611555019579
+B: spikes on AQI or PM2.5,10%,Hampel (calibrated),20,12.253891529060677
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),1,14.622429189825858
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),2,13.07180642421008
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),3,12.476734168492246
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),4,14.672136408275463
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),5,12.983947299216366
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),6,12.54737051816832
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),7,13.662254259779125
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),8,12.554714621485136
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),9,14.525449838729827
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),10,12.659542038062291
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),11,12.985687104503166
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),12,12.296690915904847
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),13,12.448160907341386
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),14,14.54786554002248
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),15,11.458694767971446
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),16,11.219005700272335
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),17,11.5246658873679
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),18,13.219520455459767
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),19,13.759447565916373
+B: spikes on AQI or PM2.5,10%,Hampel (t=3),20,12.418778720158008
+B: spikes on AQI or PM2.5,20%,Edge (ours),1,12.598366593944291
+B: spikes on AQI or PM2.5,20%,Edge (ours),2,11.24915958346065
+B: spikes on AQI or PM2.5,20%,Edge (ours),3,12.482541810959182
+B: spikes on AQI or PM2.5,20%,Edge (ours),4,11.689360771098979
+B: spikes on AQI or PM2.5,20%,Edge (ours),5,13.885121874737333
+B: spikes on AQI or PM2.5,20%,Edge (ours),6,11.236335489136966
+B: spikes on AQI or PM2.5,20%,Edge (ours),7,10.671576430697082
+B: spikes on AQI or PM2.5,20%,Edge (ours),8,10.81894469042447
+B: spikes on AQI or PM2.5,20%,Edge (ours),9,12.314928479952053
+B: spikes on AQI or PM2.5,20%,Edge (ours),10,11.340399278597072
+B: spikes on AQI or PM2.5,20%,Edge (ours),11,11.424263802491943
+B: spikes on AQI or PM2.5,20%,Edge (ours),12,11.188970711644343
+B: spikes on AQI or PM2.5,20%,Edge (ours),13,12.20131365060741
+B: spikes on AQI or PM2.5,20%,Edge (ours),14,12.318562734462683
+B: spikes on AQI or PM2.5,20%,Edge (ours),15,10.211010495985555
+B: spikes on AQI or PM2.5,20%,Edge (ours),16,11.124792399082928
+B: spikes on AQI or PM2.5,20%,Edge (ours),17,10.631521316877558
+B: spikes on AQI or PM2.5,20%,Edge (ours),18,11.164450872268718
+B: spikes on AQI or PM2.5,20%,Edge (ours),19,11.981753560790724
+B: spikes on AQI or PM2.5,20%,Edge (ours),20,13.168566347589733
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",1,13.118260321602735
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",2,15.14863679331446
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",3,13.872182796828639
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",4,11.820632420072702
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",5,15.772455859516583
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",6,10.888440156990765
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",7,14.033912477955061
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",8,13.865764026277779
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",9,12.485119209815009
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",10,11.972456690336992
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",11,12.785658473208027
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",12,11.287007520953233
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",13,12.798110058610966
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",14,13.959010559866835
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",15,11.172835285490798
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",16,11.221566603860968
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",17,11.488434933421146
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",18,11.987277209618929
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",19,13.376897639637773
+B: spikes on AQI or PM2.5,20%,"Edge, ratio rule only",20,14.345330172415377
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,1,12.447557016771828
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,2,12.003918715410586
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,3,13.041496247615095
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,4,12.591908930389463
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,5,12.50169066621454
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,6,13.77758859321508
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,7,15.719916701742592
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,8,11.594105255831161
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,9,13.528841257129102
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,10,12.360505456378274
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,11,12.601871817976416
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,12,11.86345904337413
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,13,16.72422938072342
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,14,13.081064733083549
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,15,10.880116347409484
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,16,12.341633899396513
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,17,11.534300235393541
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,18,11.859240659815931
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,19,14.701067984174202
+B: spikes on AQI or PM2.5,20%,Hampel (cal.) + cross-check,20,16.727876834912134
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),1,14.211263391042195
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),2,14.1679376954145
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),3,14.862108565408041
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),4,13.376407817394655
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),5,14.654040134697553
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),6,13.720749290664008
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),7,16.52072954995762
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),8,13.896846497714774
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),9,16.10128743439132
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),10,16.086248882732324
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),11,13.597837533906034
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),12,13.239718984575301
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),13,16.83948194332892
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),14,15.134483712927173
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),15,14.307199450267186
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),16,15.540975282079451
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),17,13.521265077250604
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),18,13.891925382588672
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),19,15.33564731243099
+B: spikes on AQI or PM2.5,20%,Hampel (calibrated),20,19.253730676160522
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),1,13.102990123900437
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),2,13.631043785264959
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),3,13.43747283706586
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),4,14.207636243177607
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),5,13.178385781573555
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),6,13.847524518367283
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),7,15.901994834397883
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),8,13.51307424999158
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),9,14.139245055805832
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),10,13.422714190297503
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),11,14.13160692479125
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),12,13.894122822348079
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),13,16.15746280906857
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),14,13.353780256248399
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),15,11.492328724576046
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),16,14.76090098470616
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),17,13.134216293934724
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),18,12.944289488480857
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),19,14.937497482757328
+B: spikes on AQI or PM2.5,20%,Hampel (t=3),20,17.479073720942555

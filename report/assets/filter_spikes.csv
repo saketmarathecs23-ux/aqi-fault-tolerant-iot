@@ -1,0 +1,81 @@
+Field,Spike size,Method,RMSE,RMSE std,Spikes detected %
+AQI,x1.2-1.5,No spike filter,10.811,0.172,0.0
+AQI,x1.2-1.5,Rolling median,14.611,0.123,95.89
+AQI,x1.2-1.5,Hampel (t=3),12.171,0.248,50.242
+AQI,x1.2-1.5,Hampel (calibrated),10.79,0.159,2.479
+AQI,x1.2-1.5,"Edge, ratio rule only",10.811,0.172,0.0
+AQI,x1.2-1.5,Edge (ours),10.811,0.172,0.0
+AQI,x1.2-1.5,Cross-check only,10.811,0.172,0.0
+AQI,x1.2-1.5,Hampel (cal.) + cross-check,10.79,0.159,2.479
+AQI,x1.5-2,No spike filter,12.587,0.371,0.0
+AQI,x1.5-2,Rolling median,14.74,0.259,97.419
+AQI,x1.5-2,Hampel (t=3),12.481,0.639,83.662
+AQI,x1.5-2,Hampel (calibrated),12.331,0.322,13.199
+AQI,x1.5-2,"Edge, ratio rule only",12.444,0.361,0.952
+AQI,x1.5-2,Edge (ours),12.444,0.361,0.952
+AQI,x1.5-2,Cross-check only,12.587,0.371,0.0
+AQI,x1.5-2,Hampel (cal.) + cross-check,12.331,0.322,13.199
+AQI,x2-3,No spike filter,17.175,1.151,0.0
+AQI,x2-3,Rolling median,14.878,0.323,97.945
+AQI,x2-3,Hampel (t=3),12.358,0.372,93.885
+AQI,x2-3,Hampel (calibrated),14.218,1.294,45.11
+AQI,x2-3,"Edge, ratio rule only",15.307,0.41,17.207
+AQI,x2-3,Edge (ours),15.307,0.41,17.207
+AQI,x2-3,Cross-check only,17.175,1.151,0.0
+AQI,x2-3,Hampel (cal.) + cross-check,14.218,1.294,45.11
+AQI,x3-5,No spike filter,26.051,2.936,6.013
+AQI,x3-5,Rolling median,14.753,0.367,98.471
+AQI,x3-5,Hampel (t=3),12.188,0.278,97.945
+AQI,x3-5,Hampel (calibrated),13.491,1.568,80.607
+AQI,x3-5,"Edge, ratio rule only",12.273,1.041,83.064
+AQI,x3-5,Edge (ours),12.273,1.041,83.064
+AQI,x3-5,Cross-check only,26.051,2.936,6.013
+AQI,x3-5,Hampel (cal.) + cross-check,13.491,1.568,80.607
+AQI,x5-8,No spike filter,30.312,2.387,45.987
+AQI,x5-8,Rolling median,14.537,0.129,98.471
+AQI,x5-8,Hampel (t=3),12.109,0.179,98.471
+AQI,x5-8,Hampel (calibrated),11.772,1.129,95.966
+AQI,x5-8,"Edge, ratio rule only",10.27,0.184,97.995
+AQI,x5-8,Edge (ours),10.27,0.184,97.995
+AQI,x5-8,Cross-check only,30.312,2.387,45.987
+AQI,x5-8,Hampel (cal.) + cross-check,11.772,1.129,95.966
+PM2.5,x1.2-1.5,No spike filter,11.505,0.576,0.0
+PM2.5,x1.2-1.5,Rolling median,14.515,0.168,92.911
+PM2.5,x1.2-1.5,Hampel (t=3),12.398,0.273,29.882
+PM2.5,x1.2-1.5,Hampel (calibrated),11.497,0.558,0.0
+PM2.5,x1.2-1.5,"Edge, ratio rule only",11.505,0.576,0.0
+PM2.5,x1.2-1.5,Edge (ours),10.709,0.379,5.986
+PM2.5,x1.2-1.5,Cross-check only,10.709,0.379,5.986
+PM2.5,x1.2-1.5,Hampel (cal.) + cross-check,10.715,0.381,5.986
+PM2.5,x1.5-2,No spike filter,14.155,1.072,0.0
+PM2.5,x1.5-2,Rolling median,14.613,0.182,93.911
+PM2.5,x1.5-2,Hampel (t=3),12.271,0.939,51.278
+PM2.5,x1.5-2,Hampel (calibrated),14.113,0.889,1.529
+PM2.5,x1.5-2,"Edge, ratio rule only",13.851,0.991,0.476
+PM2.5,x1.5-2,Edge (ours),11.1,0.5,19.912
+PM2.5,x1.5-2,Cross-check only,11.1,0.5,19.912
+PM2.5,x1.5-2,Hampel (cal.) + cross-check,11.078,0.499,20.439
+PM2.5,x2-3,No spike filter,21.193,3.82,0.0
+PM2.5,x2-3,Rolling median,14.897,0.562,96.942
+PM2.5,x2-3,Hampel (t=3),12.398,1.039,80.159
+PM2.5,x2-3,Hampel (calibrated),21.122,3.731,3.108
+PM2.5,x2-3,"Edge, ratio rule only",19.426,0.993,3.031
+PM2.5,x2-3,Edge (ours),11.358,0.663,41.932
+PM2.5,x2-3,Cross-check only,11.36,0.661,41.406
+PM2.5,x2-3,Hampel (cal.) + cross-check,11.202,0.72,43.987
+PM2.5,x3-5,No spike filter,29.19,4.88,0.0
+PM2.5,x3-5,Rolling median,15.1,0.859,97.419
+PM2.5,x3-5,Hampel (t=3),12.359,0.569,93.411
+PM2.5,x3-5,Hampel (calibrated),28.067,4.267,12.147
+PM2.5,x3-5,"Edge, ratio rule only",22.958,2.145,21.865
+PM2.5,x3-5,Edge (ours),10.626,0.444,84.269
+PM2.5,x3-5,Cross-check only,10.626,0.444,84.269
+PM2.5,x3-5,Hampel (cal.) + cross-check,10.69,0.506,84.296
+PM2.5,x5-8,No spike filter,31.801,4.245,0.0
+PM2.5,x5-8,Rolling median,15.519,1.502,97.419
+PM2.5,x5-8,Hampel (t=3),11.515,0.812,97.469
+PM2.5,x5-8,Hampel (calibrated),25.794,2.161,36.145
+PM2.5,x5-8,"Edge, ratio rule only",16.475,1.742,67.886
+PM2.5,x5-8,Edge (ours),10.377,0.295,97.043
+PM2.5,x5-8,Cross-check only,10.377,0.295,97.043
+PM2.5,x5-8,Hampel (cal.) + cross-check,10.769,0.707,95.516

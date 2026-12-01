@@ -1,0 +1,17 @@
+Scenario,Fault rate,Tested,Compared with,Tested RMSE,Reference RMSE,n seeds,mean diff,CI low,CI high,p (paired t),p (Wilcoxon),a better in seeds,p Holm (paired t),p Holm (Wilcoxon)
+A: spikes on AQI,10%,Augmented (AQI spikes) + Repair OFF,Clean-trained + Edge ON,12.3007,10.9832,20,1.3175,-0.8519,3.487,0.219,0.0001,1,0.4003,0.0006
+A: spikes on AQI,20%,Augmented (AQI spikes) + Repair OFF,Clean-trained + Edge ON,17.9759,11.8882,20,6.0877,1.7524,10.423,0.0084,0.0002,1,0.0505,0.001
+A: spikes on AQI,10%,Augmented (AQI spikes) + Edge ON,Clean-trained + Edge ON,11.0652,10.9832,20,0.082,0.0057,0.1583,0.0365,0.0441,7,0.146,0.0881
+A: spikes on AQI,20%,Augmented (AQI spikes) + Edge ON,Clean-trained + Edge ON,11.6914,11.8882,20,-0.1968,-0.507,0.1135,0.2001,0.2611,12,0.4003,0.2611
+A: spikes on AQI,10%,Augmented (AQI spikes) + Repair OFF,Clean-trained + Repair OFF,12.3007,18.3652,20,-6.0644,-7.0961,-5.0328,0.0,0.0,20,0.0,0.0
+A: spikes on AQI,20%,Augmented (AQI spikes) + Repair OFF,Clean-trained + Repair OFF,17.9759,27.6522,20,-9.6763,-11.2589,-8.0937,0.0,0.0,20,0.0,0.0
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes) + Repair OFF,Clean-trained + Edge ON,11.4609,10.7679,20,0.693,0.4045,0.9816,0.0001,0.0,1,0.0007,0.0
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes) + Repair OFF,Clean-trained + Edge ON,13.0913,11.6851,20,1.4062,0.4804,2.332,0.0049,0.0,1,0.0346,0.0
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes) + Edge ON,Clean-trained + Edge ON,11.1165,10.7679,20,0.3486,0.2837,0.4134,0.0,0.0,0,0.0,0.0
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes) + Edge ON,Clean-trained + Edge ON,11.9199,11.6851,20,0.2348,0.1141,0.3554,0.0007,0.002,3,0.0052,0.0099
+B: spikes on AQI or PM2.5,10%,Augmented (AQI+PM2.5 spikes) + Repair OFF,Clean-trained + Repair OFF,11.4609,17.1457,20,-5.6848,-6.9256,-4.4439,0.0,0.0,20,0.0,0.0
+B: spikes on AQI or PM2.5,20%,Augmented (AQI+PM2.5 spikes) + Repair OFF,Clean-trained + Repair OFF,13.0913,21.9741,20,-8.8828,-10.1211,-7.6444,0.0,0.0,20,0.0,0.0
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes) + Repair OFF,Clean-trained + Edge ON,14.6181,10.7679,20,3.8502,1.9394,5.761,0.0005,0.0,0,0.0042,0.0
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes) + Repair OFF,Clean-trained + Edge ON,17.8023,11.6851,20,6.1172,4.3973,7.8371,0.0,0.0,0,0.0,0.0
+B: spikes on AQI or PM2.5,10%,Augmented (AQI spikes) + Edge ON,Clean-trained + Edge ON,10.8692,10.7679,20,0.1013,0.021,0.1816,0.0161,0.0121,4,0.0807,0.0483
+B: spikes on AQI or PM2.5,20%,Augmented (AQI spikes) + Edge ON,Clean-trained + Edge ON,11.7678,11.6851,20,0.0827,-0.0025,0.168,0.0565,0.0266,5,0.1696,0.0799

@@ -1,0 +1,9 @@
+Method,AQI changed % (train),Pollutants changed % (train),AQI changed % (test),Pollutants changed % (test),"RMSE, no faults"
+No spike filter,0.0,0.0,0.0,0.0,10.097
+Rolling median,85.153,80.7,87.121,87.29,14.449
+Hampel (t=3),14.98,15.076,13.889,13.215,12.012
+Hampel (calibrated),0.866,1.087,1.515,0.281,10.102
+"Edge, ratio rule only",0.666,0.799,0.0,0.0,10.097
+Edge (ours),0.666,1.006,0.0,0.0,10.097
+Cross-check only,0.0,0.289,0.0,0.0,10.097
+Hampel (cal.) + cross-check,0.866,1.324,1.515,0.281,10.102

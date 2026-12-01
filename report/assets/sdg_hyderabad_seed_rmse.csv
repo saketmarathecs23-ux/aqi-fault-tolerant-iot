@@ -1,0 +1,121 @@
+Setting,Fault,Method,Seed,RMSE
+Hyderabad,No faults,Edge (recalibrated),1,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),2,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),3,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),4,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),5,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),6,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),7,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),8,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),9,11.916630291058189
+Hyderabad,No faults,Edge (recalibrated),10,11.916630291058189
+Hyderabad,No faults,Edge + both (recalibrated),1,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),2,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),3,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),4,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),5,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),6,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),7,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),8,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),9,11.798251598142299
+Hyderabad,No faults,Edge + both (recalibrated),10,11.798251598142299
+Hyderabad,No faults,Edge + both (Bengaluru settings),1,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),2,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),3,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),4,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),5,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),6,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),7,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),8,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),9,11.916630291058189
+Hyderabad,No faults,Edge + both (Bengaluru settings),10,11.916630291058189
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),1,24.000317386720987
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),2,19.188656089112506
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),3,18.567280379360504
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),4,19.716649185706466
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),5,17.594031079132105
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),6,19.83154929195402
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),7,20.276111687761134
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),8,20.276531140391885
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),9,19.370776249449438
+Hyderabad,"Stuck, 7 readings",Edge (recalibrated),10,20.33801347586923
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),1,20.33761266478303
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),2,17.495762424241086
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),3,17.422942436043225
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),4,20.785932528630706
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),5,17.634581951692887
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),6,17.72987546951722
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),7,18.76439410418724
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),8,18.628369103971917
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),9,18.500256933580108
+Hyderabad,"Stuck, 7 readings",Edge + both (recalibrated),10,19.843903339580734
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),1,20.30004671812616
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),2,17.554184979280098
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),3,17.417534755458536
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),4,20.95732021599876
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),5,17.667234289960586
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),6,17.81771949297032
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),7,18.82718996014836
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),8,18.65737075638331
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),9,18.653792342727147
+Hyderabad,"Stuck, 7 readings",Edge + both (Bengaluru settings),10,20.03102685293598
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),1,16.034736074303456
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),2,16.46679229173224
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),3,15.90815365796692
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),4,16.607005884607002
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),5,16.0722366469453
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),6,16.81033404592725
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),7,16.034194795596758
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),8,16.13167230741795
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),9,17.517821942196573
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge (recalibrated),10,16.71168047248582
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),1,12.30843354054224
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),2,11.924186215220804
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),3,12.441104852969993
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),4,12.85743245468096
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),5,12.581862289257318
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),6,12.560706829131135
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),7,11.89528213336779
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),8,12.62399547125846
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),9,12.542304699279796
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (recalibrated),10,12.337522683265865
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),1,14.229722736743275
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),2,14.166844269582535
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),3,14.20796733914547
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),4,14.8219200246445
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),5,14.113293973079903
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),6,15.226885225345182
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),7,14.405370069713118
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),8,14.667718868589622
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),9,16.00298462460243
+Hyderabad,"Drift on AQI (+5% per reading, 14)",Edge + both (Bengaluru settings),10,14.782727751520053
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),1,18.227820919854473
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),2,20.046813595909132
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),3,15.139030231379863
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),4,13.453968858848413
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),5,16.65616691751256
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),6,14.435342860623043
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),7,19.4556102692162
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),8,18.746157893966863
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),9,16.647715549282488
+Hyderabad,"All seven kinds, 10%",Edge (recalibrated),10,18.536064653275893
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),1,16.782908068683902
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),2,19.50929991323979
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),3,13.88080350421737
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),4,12.585952229220062
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),5,15.718250724529515
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),6,13.320699925631843
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),7,18.486859712911976
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),8,17.67679448893351
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),9,15.303965112331115
+Hyderabad,"All seven kinds, 10%",Edge + both (recalibrated),10,17.755803385522626
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),1,17.36853625082607
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),2,20.01859388785543
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),3,14.811573489232421
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),4,12.780237344569981
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),5,16.06156202239793
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),6,14.056663731549012
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),7,19.38923789302507
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),8,18.44155962450139
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),9,15.975756196959344
+Hyderabad,"All seven kinds, 10%",Edge + both (Bengaluru settings),10,18.45838737778923

@@ -1,0 +1,39 @@
+{
+ "city": "Hyderabad",
+ "cutoff": "2019-05-27",
+ "test days": 401,
+ "persistence RMSE": 14.043573090106275,
+ "edge ratios": {
+  "AQI": 2.5,
+  "PM2.5": 4.0,
+  "PM10": 2.5,
+  "NO": 4.0,
+  "NO2": 4.0,
+  "NOx": 3.0,
+  "NH3": 2.5,
+  "CO": 2.0,
+  "SO2": 4.0,
+  "O3": 2.0
+ },
+ "cross-check tolerance": 15,
+ "hampel t": {
+  "AQI": 20.0,
+  "PM2.5": 30.0,
+  "PM10": 15.0,
+  "NO": 20.0,
+  "NO2": 20.0,
+  "NOx": 20.0,
+  "NH3": 30.0,
+  "CO": 30.0,
+  "SO2": 15.0,
+  "O3": 15.0
+ },
+ "training readings": 1478,
+ "RMSE, no faults": {
+  "Repair OFF (naive)": 11.095780325080515,
+  "Hampel (calibrated)": 11.16428147812,
+  "Hampel (cal.) + cross-check": 12.0520749550935,
+  "Edge (recalibrated)": 11.916630291058189,
+  "Edge (Bengaluru settings)": 11.087350172735945
+ }
+}

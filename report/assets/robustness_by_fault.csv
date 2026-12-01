@@ -1,0 +1,6 @@
+Fault (10% alone),RMSE OFF,RMSE ON,Days predicted % OFF,Days predicted % ON
+dropout,11.054,11.054,90.424,90.424
+stuck,12.375,12.375,100.0,100.0
+spike,37.371,10.789,100.0,100.0
+delay,10.068,10.079,100.0,100.0
+duplicate,10.096,10.097,100.0,100.0

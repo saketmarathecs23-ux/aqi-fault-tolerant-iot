@@ -1,0 +1,10 @@
+{
+ "city": "Bengaluru",
+ "cutoff": "2019-05-27",
+ "test days": 401,
+ "persistence RMSE": 11.42917036193331,
+ "RMSE, no faults": {
+  "Edge (tol 50, adopted)": 10.097433141515793,
+  "Edge (tol 30, window rule)": 9.850763249414229
+ }
+}
